@@ -1,11 +1,11 @@
 {
-  "name": "site",
+  "name": "kasper-title-loans",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --port 3847",
     "build": "next build",
-    "start": "next start",
+    "start": "next start --port 3847",
     "lint": "eslint"
   },
   "dependencies": {

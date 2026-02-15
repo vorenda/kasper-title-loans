@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Title Loans in [City], [State] | Kasper Title Loans</title>
+  <meta name="description" content="Get fast title loans in [City], [State]. Same-day approval, competitive rates, and local service. Apply online or call ([AreaCode]) XXX-XXXX.">
+  <link rel="stylesheet" href="design-system.css">
+  <style>
+    /* ============================================
+       CITY PAGE STYLES - Anti-Doorway Template
+       Kasper Title Loans
+       ============================================ */
+
+    /* Header (Same as Homepage) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      background: var(--color-background);
+      padding: var(--space-4) 0;
+      z-index: var(--z-sticky);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+
+    .logo {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      color: var(--color-text);
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: var(--color-accent);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: var(--space-6);
+    }
+
+    .main-nav a {
+      color: var(--color-text);
+      font-weight: 500;
+      transition: color var(--transition-fast);
+    }
+
+    .main-nav a:hover {
+      color: var(--color-accent);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+    }
+
+    .cta-phone {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      color: var(--color-accent);
+      font-weight: 600;
+      font-size: var(--text-lg);
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--color-text);
+      font-size: var(--text-2xl);
+      cursor: pointer;
+      padding: var(--space-2);
+    }
+
+    /* Breadcrumbs */
+    .breadcrumbs {
+      font-size: var(--text-sm);
+      margin-bottom: var(--space-4);
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+    }
+
+    .breadcrumbs a {
+      color: var(--color-text-muted);
+      transition: color var(--transition-fast);
+    }
+
+    .breadcrumbs a:hover {
+      color: var(--color-accent);
+    }
+
+    .breadcrumbs span {
+      color: var(--color-text);
+    }
+
+    .breadcrumbs .separator {
+      color: var(--color-text-muted);
+    }
+
+    /* City Hero */
+    .city-hero {
+      padding: var(--space-16) 0 var(--space-20);
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    }
+
+    .city-hero-content {
+      max-width: 800px;
+    }
+
+    .city-hero h1 {
+      font-size: var(--text-5xl);
+      margin-bottom: var(--space-4);
+    }
+
+    .city-hero h1 span {
+      color: var(--color-accent);
+    }
+
+    .city-hero .hero-subtitle {
+      font-size: var(--text-xl);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-8);
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      margin-bottom: var(--space-6);
+    }
+
+    .btn-phone-large {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      background: var(--color-success);
+      color: white;
+      padding: var(--space-4) var(--space-6);
+      border-radius: var(--radius-lg);
+      font-size: var(--text-lg);
+      font-weight: 600;
+      text-decoration: none;
+      transition: all var(--transition-fast);
+    }
+
+    .btn-phone-large:hover {
+      background: #16a34a;
+      transform: translateY(-2px);
+    }
+
+    /* Local Proof Section - ANTI-DOORWAY CRITICAL */
+    .local-proof {
+      padding: var(--space-16) 0;
+      background: var(--color-background-alt);
+    }
+
+    .local-proof h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .local-facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-4);
+      margin-bottom: var(--space-8);
+    }
+
+    .fact-card {
+      background: var(--color-surface);
+      padding: var(--space-5);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-4);
+    }
+
+    .fact-icon {
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .fact-card p {
+      margin: 0;
+      color: var(--color-text-muted);
+    }
+
+    .fact-card strong {
+      color: var(--color-text);
+    }
+
+    .also-serving {
+      text-align: center;
+      color: var(--color-text-muted);
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--color-border);
+    }
+
+    .also-serving a {
+      color: var(--color-accent);
+      margin: 0 var(--space-2);
+    }
+
+    /* Services Available */
+    .services-available {
+      padding: var(--space-16) 0;
+    }
+
+    .services-available h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .service-link-card {
+      background: var(--color-surface);
+      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+      text-decoration: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all var(--transition-fast);
+    }
+
+    .service-link-card:hover {
+      border-color: var(--color-accent);
+      transform: translateX(4px);
+    }
+
+    .service-link-card h3 {
+      font-size: var(--text-lg);
+      color: var(--color-text);
+      margin-bottom: var(--space-1);
+    }
+
+    .service-link-card p {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      margin: 0;
+    }
+
+    .link-arrow {
+      font-size: var(--text-2xl);
+      color: var(--color-accent);
+    }
+
+    /* State Compliance Section - YMYL CRITICAL */
+    .state-compliance {
+      padding: var(--space-16) 0;
+      background: var(--color-background-alt);
+    }
+
+    .state-compliance h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .compliance-box {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--color-warning);
+      padding: var(--space-8);
+      border-radius: var(--radius-lg);
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .compliance-box h3 {
+      font-family: var(--font-body);
+      font-size: var(--text-xl);
+      margin-bottom: var(--space-6);
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+
+    .compliance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: var(--space-6);
+      margin-bottom: var(--space-6);
+    }
+
+    .compliance-item {
+      text-align: center;
+      padding: var(--space-4);
+      background: var(--color-background-alt);
+      border-radius: var(--radius-md);
+    }
+
+    .compliance-item .label {
+      display: block;
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-2);
+    }
+
+    .compliance-item .value {
+      font-weight: 700;
+      font-size: var(--text-xl);
+      color: var(--color-text);
+    }
+
+    .consumer-protections {
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--color-border);
+    }
+
+    .consumer-protections h4 {
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      font-weight: 600;
+      margin-bottom: var(--space-4);
+      color: var(--color-text);
+    }
+
+    .consumer-protections ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: var(--space-3);
+    }
+
+    .consumer-protections li {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-2);
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .consumer-protections li::before {
+      content: "\\2713";
+      color: var(--color-success);
+      font-weight: bold;
+    }
+
+    /* Local Reviews */
+    .local-reviews {
+      padding: var(--space-16) 0;
+    }
+
+    .local-reviews h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .review-card {
+      background: var(--color-surface);
+      padding: var(--space-6);
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--color-border);
+    }
+
+    .review-card blockquote {
+      font-size: var(--text-base);
+      font-style: italic;
+      color: var(--color-text);
+      margin: var(--space-4) 0;
+      line-height: 1.7;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+    }
+
+    .reviewer-avatar {
+      width: 40px;
+      height: 40px;
+      background: var(--color-accent);
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: var(--text-sm);
+      color: var(--color-text-on-accent);
+    }
+
+    .reviewer-info .name {
+      display: block;
+      font-weight: 600;
+      color: var(--color-text);
+      font-size: var(--text-sm);
+    }
+
+    .reviewer-info .location {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+
+    /* NAP Section */
+    .nap-section {
+      padding: var(--space-16) 0;
+      background: var(--color-background-alt);
+    }
+
+    .nap-card {
+      background: var(--color-primary);
+      padding: var(--space-10);
+      border-radius: var(--radius-2xl);
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .nap-card h3 {
+      font-size: var(--text-2xl);
+      margin-bottom: var(--space-6);
+    }
+
+    .nap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .nap-item {
+      text-align: center;
+    }
+
+    .nap-label {
+      display: block;
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-2);
+    }
+
+    .nap-value {
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .nap-value.phone {
+      font-size: var(--text-2xl);
+      color: var(--color-accent);
+      text-decoration: none;
+      display: block;
+    }
+
+    .nap-value.phone:hover {
+      color: var(--color-accent-light);
+    }
+
+    /* Nearby Locations */
+    .nearby-locations {
+      padding: var(--space-16) 0;
+    }
+
+    .nearby-locations h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .location-card {
+      background: var(--color-surface);
+      padding: var(--space-5);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--color-border);
+      text-decoration: none;
+      text-align: center;
+      transition: all var(--transition-fast);
+    }
+
+    .location-card:hover {
+      border-color: var(--color-accent);
+      transform: translateY(-2px);
+    }
+
+    .location-card h4 {
+      font-size: var(--text-base);
+      color: var(--color-text);
+      margin-bottom: var(--space-1);
+    }
+
+    .location-card .distance {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      padding: var(--space-16) 0;
+      background: var(--color-background-alt);
+    }
+
+    .faq-section h2 {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: var(--space-5);
+      background: none;
+      border: none;
+      text-align: left;
+      font-family: var(--font-body);
+      font-size: var(--text-lg);
+      font-weight: 600;
+      color: var(--color-text);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: color var(--transition-fast);
+    }
+
+    .faq-question:hover {
+      color: var(--color-accent);
+    }
+
+    .faq-icon {
+      font-size: var(--text-2xl);
+      color: var(--color-accent);
+      transition: transform var(--transition-fast);
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-answer-inner {
+      padding: 0 var(--space-5) var(--space-5);
+    }
+
+    .faq-answer p {
+      color: var(--color-text-muted);
+      margin: 0;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 500px;
+    }
+
+    /* CTA Section */
+    .cta-section {
+      padding: var(--space-16) 0;
+      background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: var(--text-3xl);
+      margin-bottom: var(--space-4);
+    }
+
+    .cta-section p {
+      font-size: var(--text-lg);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-8);
+    }
+
+    .cta-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      justify-content: center;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--color-primary-dark);
+      padding: var(--space-12) 0 var(--space-6);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr repeat(3, 1fr);
+      gap: var(--space-8);
+      margin-bottom: var(--space-8);
+    }
+
+    .footer-brand {
+      max-width: 280px;
+    }
+
+    .footer-brand .logo {
+      display: block;
+      margin-bottom: var(--space-4);
+    }
+
+    .footer-brand p {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-body);
+      font-size: var(--text-base);
+      font-weight: 600;
+      color: var(--color-text);
+      margin-bottom: var(--space-4);
+    }
+
+    .footer-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-col ul li {
+      margin-bottom: var(--space-2);
+    }
+
+    .footer-col ul a {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    .footer-col ul a:hover {
+      color: var(--color-accent);
+    }
+
+    .footer-bottom {
+      padding-top: var(--space-6);
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-4);
+    }
+
+    .footer-bottom p {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+      margin: 0;
+    }
+
+    .legal-links {
+      display: flex;
+      gap: var(--space-6);
+    }
+
+    .legal-links a {
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--color-background);
+        flex-direction: column;
+        padding: var(--space-4);
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .main-nav.open {
+        display: flex;
+      }
+
+      .mobile-menu-toggle {
+        display: block;
+      }
+
+      .header-cta .btn {
+        display: none;
+      }
+
+      .city-hero {
+        padding: var(--space-10) 0;
+      }
+
+      .city-hero h1 {
+        font-size: var(--text-3xl);
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+      }
+
+      .nap-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .legal-links {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+  </style>
+
+  <!-- Schema.org Markup for Local Business (YMYL) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FinancialService",
+    "name": "Kasper Title Loans - [City]",
+    "description": "Fast title loans in [City], [State]. Same-day approval with competitive rates.",
+    "url": "https://kaspertitleloans.com/locations/[state-slug]/[city-slug]",
+    "telephone": "+1[AreaCode]XXXXXXX",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "[City]",
+      "addressRegion": "[State]",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "[Latitude]",
+      "longitude": "[Longitude]"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "[City]"
+    },
+    "priceRange": "$$",
+    "openingHours": "Mo-Fr 09:00-18:00, Sa 10:00-16:00"
+  }
+  </script>
+
+  <!-- BreadcrumbList Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://kaspertitleloans.com"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Locations",
+        "item": "https://kaspertitleloans.com/locations"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "[State]",
+        "item": "https://kaspertitleloans.com/locations/[state-slug]"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "[City]",
+        "item": "https://kaspertitleloans.com/locations/[state-slug]/[city-slug]"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="/" class="logo">Kasper <span>Title Loans</span></a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="/services">Services</a>
+          <a href="/locations">Locations</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+        </nav>
+
+        <div class="header-cta">
+          <a href="tel:+1[AreaCode]XXXXXXX" class="cta-phone">
+            <span>([AreaCode]) XXX-XXXX</span>
+          </a>
+          <a href="/apply" class="btn btn-primary">Apply Now</a>
+        </div>
+
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+          <span>&#9776;</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- City Hero Section -->
+  <section class="city-hero">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span class="separator">/</span>
+        <a href="/locations">Locations</a>
+        <span class="separator">/</span>
+        <a href="/locations/[state-slug]">[State]</a>
+        <span class="separator">/</span>
+        <span>[City]</span>
+      </nav>
+
+      <div class="city-hero-content">
+        <h1>Title Loans in <span>[City], [State]</span></h1>
+        <p class="hero-subtitle">Get fast cash using your vehicle title. Same-day approval near [Landmark]. Keep driving while you pay.</p>
+
+        <div class="hero-ctas">
+          <a href="/apply" class="btn btn-primary btn-lg">Apply Online Now</a>
+          <a href="tel:+1[AreaCode]XXXXXXX" class="btn-phone-large">
+            <span>&#128222;</span> Call ([AreaCode]) XXX-XXXX
+          </a>
+        </div>
+
+        <div class="trust-badges">
+          <div class="badge badge-success">&#10003; [State] Licensed</div>
+          <div class="badge badge-success">&#10003; Local [City] Team</div>
+          <div class="badge badge-success">&#10003; Same-Day Funding</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Proof Section - ANTI-DOORWAY CRITICAL -->
+  <section class="local-proof">
+    <div class="container">
+      <h2>Proudly Serving [City], [State]</h2>
+
+      <div class="local-facts">
+        <div class="fact-card">
+          <span class="fact-icon">&#128205;</span>
+          <div>
+            <p>Located near <strong>[Landmark Name]</strong></p>
+          </div>
+        </div>
+        <div class="fact-card">
+          <span class="fact-icon">&#128739;</span>
+          <div>
+            <p>Just off <strong>[Highway Name]</strong>, Exit <strong>[Exit Number]</strong></p>
+          </div>
+        </div>
+        <div class="fact-card">
+          <span class="fact-icon">&#127963;</span>
+          <div>
+            <p>Serving <strong>[County] County</strong> and surrounding areas</p>
+          </div>
+        </div>
+        <div class="fact-card">
+          <span class="fact-icon">&#128222;</span>
+          <div>
+            <p>Local area code: <strong>([AreaCode])</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <p class="also-serving">
+        Also serving:
+        <a href="/locations/[state-slug]/[city1-slug]">[City 1]</a>,
+        <a href="/locations/[state-slug]/[city2-slug]">[City 2]</a>,
+        <a href="/locations/[state-slug]/[city3-slug]">[City 3]</a>,
+        <a href="/locations/[state-slug]/[city4-slug]">[City 4]</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Services Available - Links UP to pillar pages -->
+  <section class="services-available">
+    <div class="container">
+      <h2>Title Loan Services in [City]</h2>
+
+      <div class="services-grid">
+        <a href="/services/car-title-loans" class="service-link-card">
+          <div>
+            <h3>Car Title Loans</h3>
+            <p>Use your car as collateral. Borrow $1,000 - $50,000.</p>
+          </div>
+          <span class="link-arrow">&rarr;</span>
+        </a>
+
+        <a href="/services/truck-title-loans" class="service-link-card">
+          <div>
+            <h3>Truck Title Loans</h3>
+            <p>Trucks and SUVs often qualify for higher amounts.</p>
+          </div>
+          <span class="link-arrow">&rarr;</span>
+        </a>
+
+        <a href="/services/motorcycle-title-loans" class="service-link-card">
+          <div>
+            <h3>Motorcycle Title Loans</h3>
+            <p>Your bike can help you get cash fast.</p>
+          </div>
+          <span class="link-arrow">&rarr;</span>
+        </a>
+
+        <a href="/services/refinance" class="service-link-card">
+          <div>
+            <h3>Title Loan Refinance</h3>
+            <p>Already have a loan? Get a better rate.</p>
+          </div>
+          <span class="link-arrow">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- State Compliance Section - YMYL CRITICAL -->
+  <section class="state-compliance">
+    <div class="container">
+      <h2>[State] Title Loan Regulations</h2>
+
+      <div class="compliance-box">
+        <h3>&#9888;&#65039; [State] Lending Requirements</h3>
+
+        <div class="compliance-grid">
+          <div class="compliance-item">
+            <span class="label">Maximum APR</span>
+            <span class="value">[APR Cap]</span>
+          </div>
+          <div class="compliance-item">
+            <span class="label">Loan Amount</span>
+            <span class="value">$[Min] - $[Max]</span>
+          </div>
+          <div class="compliance-item">
+            <span class="label">Term Limits</span>
+            <span class="value">[Min] - [Max] days</span>
+          </div>
+          <div class="compliance-item">
+            <span class="label">Regulator</span>
+            <span class="value">[Agency]</span>
+          </div>
+        </div>
+
+        <div class="consumer-protections">
+          <h4>Your Consumer Protections</h4>
+          <ul>
+            <li>[Protection 1 - e.g., Right to rescind within 3 days]</li>
+            <li>[Protection 2 - e.g., No prepayment penalties]</li>
+            <li>[Protection 3 - e.g., Required disclosure of all fees]</li>
+            <li>[Protection 4 - e.g., Maximum interest rate cap]</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Local Reviews -->
+  <section class="local-reviews">
+    <div class="container">
+      <h2>Reviews from [City] Customers</h2>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"[Review text mentioning local details like nearby landmark or neighborhood]"</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar">[I]</div>
+            <div class="reviewer-info">
+              <span class="name">[First Name] [Last Initial].</span>
+              <span class="location">[City], [State]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"[Another review with local context]"</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar">[I]</div>
+            <div class="reviewer-info">
+              <span class="name">[First Name] [Last Initial].</span>
+              <span class="location">[City], [State]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+          <blockquote>"[Third review with local context]"</blockquote>
+          <div class="reviewer">
+            <div class="reviewer-avatar">[I]</div>
+            <div class="reviewer-info">
+              <span class="name">[First Name] [Last Initial].</span>
+              <span class="location">[City], [State]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAP Section (Name, Address, Phone) -->
+  <section class="nap-section">
+    <div class="container">
+      <div class="nap-card">
+        <h3>Contact Kasper Title Loans in [City]</h3>
+        <div class="nap-grid">
+          <div class="nap-item">
+            <span class="nap-label">Phone</span>
+            <a href="tel:+1[AreaCode]XXXXXXX" class="nap-value phone">
+              ([AreaCode]) XXX-XXXX
+            </a>
+          </div>
+          <div class="nap-item">
+            <span class="nap-label">Hours</span>
+            <span class="nap-value">Mon-Fri: 9am-6pm<br>Sat: 10am-4pm</span>
+          </div>
+          <div class="nap-item">
+            <span class="nap-label">Service Area</span>
+            <span class="nap-value">[City] &amp; [County] County</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nearby Locations -->
+  <section class="nearby-locations">
+    <div class="container">
+      <h2>Nearby Locations</h2>
+
+      <div class="locations-grid">
+        <a href="/locations/[state-slug]/[nearby-city-1]" class="location-card">
+          <h4>[Nearby City 1]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+        <a href="/locations/[state-slug]/[nearby-city-2]" class="location-card">
+          <h4>[Nearby City 2]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+        <a href="/locations/[state-slug]/[nearby-city-3]" class="location-card">
+          <h4>[Nearby City 3]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+        <a href="/locations/[state-slug]/[nearby-city-4]" class="location-card">
+          <h4>[Nearby City 4]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+        <a href="/locations/[state-slug]/[nearby-city-5]" class="location-card">
+          <h4>[Nearby City 5]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+        <a href="/locations/[state-slug]/[nearby-city-6]" class="location-card">
+          <h4>[Nearby City 6]</h4>
+          <span class="distance">[X] miles away</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Frequently Asked Questions - Title Loans in [City]</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How do I get a title loan in [City]?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Getting a title loan in [City], [State] is easy. Simply apply online or call our local [City] team at ([AreaCode]) XXX-XXXX. We'll evaluate your vehicle's value, and you can get approved in as little as 15 minutes. Stop by our location near [Landmark] or complete everything online.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What do I need to qualify for a title loan in [State]?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>To qualify for a title loan in [State], you need: a clear vehicle title in your name, a valid government ID, proof of income or ability to repay, and your vehicle for inspection. We focus on your vehicle's value, not your credit score, so bad credit is OK.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How much can I borrow with a title loan in [City]?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>The amount you can borrow depends on your vehicle's value. In [City], customers typically borrow between $[Min] and $[Max]. We offer competitive rates and work within [State]'s lending regulations to ensure fair terms.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I keep driving my car with a title loan?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Yes! You keep your car and drive it as usual throughout the loan. We only hold onto your title as collateral. Once you pay off the loan, we return your title. Many of our [City] customers drive to work, school, and everywhere else while making payments.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How fast can I get my money in [City]?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Most [City] customers receive their funds the same day they apply. Our approval process takes about 15 minutes, and once approved, we can deposit funds directly into your bank account or provide cash. Apply early in the day for fastest funding.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Get Cash Today in [City]</h2>
+      <p>Apply online in minutes or call our local [City] team. Same-day approval and funding available.</p>
+      <div class="cta-buttons">
+        <a href="/apply" class="btn btn-primary btn-lg">Apply Online Now</a>
+        <a href="tel:+1[AreaCode]XXXXXXX" class="btn btn-secondary btn-lg">Call ([AreaCode]) XXX-XXXX</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo">Kasper <span>Title Loans</span></a>
+          <p>Fast, fair, and transparent title loans in [City], [State] and beyond.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/services/car-title-loans">Car Title Loans</a></li>
+            <li><a href="/services/truck-title-loans">Truck Title Loans</a></li>
+            <li><a href="/services/motorcycle-title-loans">Motorcycle Loans</a></li>
+            <li><a href="/services/refinance">Refinancing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Locations</h4>
+          <ul>
+            <li><a href="/locations/[state-slug]">[State]</a></li>
+            <li><a href="/locations/[state-slug]/[city-slug]">[City]</a></li>
+            <li><a href="/locations">All Locations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact [City]</h4>
+          <ul>
+            <li><a href="tel:+1[AreaCode]XXXXXXX">([AreaCode]) XXX-XXXX</a></li>
+            <li>Mon-Fri: 9am-6pm</li>
+            <li>Sat: 10am-4pm</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- YMYL Disclaimers -->
+      <div class="disclaimer-box">
+        <p><strong>APR Disclosure:</strong> The Annual Percentage Rate (APR) for title loans varies by state and ranges from 36% to 299%. Actual rate depends on credit profile, loan amount, and term. Title loans should be used for short-term financial needs only, not as a long-term solution. Customers with credit difficulties should seek credit counseling.</p>
+      </div>
+
+      <div class="disclaimer-box">
+        <p><strong>[State] Notice:</strong> Kasper Title Loans is licensed to operate in [State] under license #[LICENSE]. All loans are subject to [State] regulations. [State-specific disclosure text]. Failure to repay may result in collection activity and/or repossession of your vehicle.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2024 Kasper Title Loans. All rights reserved. NMLS# XXXXXX</p>
+        <div class="legal-links">
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms">Terms of Service</a>
+          <a href="/disclosures">Disclosures</a>
+          <a href="/ccpa">CCPA Notice</a>
+          <a href="/e-consent">E-Consent</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobileMenuToggle')?.addEventListener('click', function() {
+      document.getElementById('mainNav').classList.toggle('open');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = btn.parentElement;
+        var isOpen = item.classList.contains('open');
+
+        // Close all other items
+        document.querySelectorAll('.faq-item').forEach(function(el) {
+          el.classList.remove('open');
+          el.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        // Toggle current item
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Sticky header
+    window.addEventListener('scroll', function() {
+      var header = document.querySelector('.site-header');
+      if (window.pageYOffset > 50) {
+        header.style.boxShadow = 'var(--shadow-md)';
+      } else {
+        header.style.boxShadow = 'none';
+      }
+    }, { passive: true });
+  </script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+{
+  "id": "tampa-fl",
+  "city": "Tampa",
+  "slug": "tampa",
+  "state": "Florida",
+  "stateCode": "FL",
+  "stateSlug": "florida",
+  "countyName": "Hillsborough County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Tampa, FL | Fast Cash at Ybor City Branch",
+    "metaDescription": "Need cash today? Visit our Tampa branch near Busch Gardens. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/florida/tampa",
+    "keywords": ["title loans tampa", "tampa title loans", "car title loans tampa fl", "title loan near me tampa"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Tampa, FL",
+    "subheadline": "Trusted lending at our Downtown Tampa location",
+    "ctaText": "Apply Now for Tampa Cash",
+    "ctaUrl": "/apply?location=tampa-fl",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=27.9945,-82.4447"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Tampa",
+    "directions": "We are conveniently located at 400 N Tampa Street, Suite 1200, right across from the Tampa Riverwalk and just down the road from the Ybor City Historic District. If you are taking I-275, take Exit 41 (Downtown Tampa).",
+    "landmarks": ["Tampa Riverwalk", "Ybor City Historic District"],
+    "highway": "I-275 (Lee Roy Selmon Expressway)",
+    "exit": "Exit 41 (Downtown Tampa)",
+    "neighborhoodName": "Downtown Tampa",
+    "hours": {
+      "monday": "9:00 AM - 7:00 PM",
+      "tuesday": "9:00 AM - 7:00 PM",
+      "wednesday": "9:00 AM - 7:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3524.5!2d-82.4447!3d27.9945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Tampa",
+    "street": "400 N Tampa Street, Suite 1200",
+    "city": "Tampa",
+    "state": "FL",
+    "zip": "33602",
+    "phone": "(813) 555-0912",
+    "formattedPhone": "+18135550912",
+    "formattedAddress": "400 N Tampa Street, Suite 1200, Tampa, FL 33602",
+    "coordinates": {
+      "latitude": 27.9945,
+      "longitude": -82.4447
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=27.9945,-82.4447"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Tampa?",
+    "intro": "While most customers in Hillsborough County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in Florida",
+    "content": "Residents of Tampa are protected by Florida's comprehensive title loan regulations under the Florida Office of Financial Regulation.",
+    "keyPoints": [
+      "30% APR cap on first $2,000",
+      "Licensed by FL OFR",
+      "Written agreement required",
+      "Notice before repossession",
+      "10 days notice before sale",
+      "Surplus returned within 30 days",
+      "Right to prepay without penalty"
+    ],
+    "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+    "regulatoryUrl": "https://www.flofr.gov",
+    "disclaimer": "For educational purposes only. Consult FL OFR at www.flofr.gov or (850) 487-9687"
+  },
+
+  "localReviews": {
+    "headline": "What Our Tampa Customers Say",
+    "locationId": "tampa-fl",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "Angela T.",
+        "rating": 5,
+        "text": "The Tampa team was incredibly helpful. They walked me through Florida's lending regulations and made the process easy.",
+        "date": "2026-01-24"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Tampa location? We also serve:",
+    "cities": [
+      {"name": "Miami", "slug": "miami", "url": "/locations/florida/miami", "distanceMiles": 280}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Tampa location?",
+      "answer": "Our Tampa branch is located at 400 N Tampa Street, Suite 1200, right across from the Tampa Riverwalk. Take I-275 Exit 41 for the quickest route."
+    },
+    {
+      "question": "What is the maximum interest rate in Florida?",
+      "answer": "Florida caps title loan interest at 30% APR on the first $2,000, 24% on amounts between $2,000-$3,000, and 18% on amounts over $3,000."
+    },
+    {
+      "question": "What protections do Florida borrowers have?",
+      "answer": "Florida requires written notice before repossession, 10 days notice before vehicle sale, and any surplus from the sale must be returned within 30 days."
+    },
+    {
+      "question": "Do I need an appointment at the Tampa location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Tampa branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Tampa?",
+    "subheadline": "Visit our Tampa Street location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=tampa-fl"
+    },
+    "secondaryCta": {
+      "text": "Call (813) 555-0912",
+      "url": "tel:+18135550912"
+    },
+    "address": "400 N Tampa Street, Suite 1200, Tampa, FL 33602"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Tampa",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "400 N Tampa Street, Suite 1200",
+      "addressLocality": "Tampa",
+      "addressRegion": "FL",
+      "postalCode": "33602",
+      "addressCountry": "US"
+    },
+    "telephone": "+18135550912",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 27.9945,
+      "longitude": -82.4447
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Tampa"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Florida", "url": "/locations/florida"},
+    {"label": "Tampa", "url": "/locations/florida/tampa"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1562180363-47e2aed67ea0?w=1200",
+      "alt": "Kasper Title Loans Tampa branch exterior",
+      "caption": "Our Tampa location on Tampa Street"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "spokane-wa",
+  "city": "Spokane",
+  "slug": "spokane",
+  "state": "Washington",
+  "stateCode": "WA",
+  "stateSlug": "washington",
+  "countyName": "Spokane County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Spokane, WA | Fast Cash at Riverfront Branch",
+    "metaDescription": "Need cash today? Visit our Spokane branch near Riverfront Park. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/washington/spokane",
+    "keywords": ["title loans spokane", "spokane title loans", "car title loans spokane wa", "title loan near me spokane"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Spokane, WA",
+    "subheadline": "Trusted lending at our Riverfront location",
+    "ctaText": "Apply Now for Spokane Cash",
+    "ctaUrl": "/apply?location=spokane-wa",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=47.6671,-117.433"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Spokane",
+    "directions": "We are conveniently located at 801 W Riverside Avenue, Suite 100, right across from Riverfront Park and just down the road from Spokane Falls. If you are taking I-90, take Exit 280 (Downtown).",
+    "landmarks": ["Riverfront Park", "Spokane Falls"],
+    "highway": "I-90",
+    "exit": "Exit 280 (Downtown)",
+    "neighborhoodName": "Downtown Spokane",
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "10:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2693.5!2d-117.433!3d47.6671!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Spokane",
+    "street": "801 W Riverside Avenue, Suite 100",
+    "city": "Spokane",
+    "state": "WA",
+    "zip": "99201",
+    "phone": "(509) 555-0823",
+    "formattedPhone": "+15095550823",
+    "formattedAddress": "801 W Riverside Avenue, Suite 100, Spokane, WA 99201",
+    "coordinates": {
+      "latitude": 47.6671,
+      "longitude": -117.433
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=47.6671,-117.433"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Spokane?",
+    "intro": "While most customers in Spokane County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Consumer Loan Laws in Washington State",
+    "content": "Residents of Spokane benefit from Washington's strong consumer protection laws. The state caps consumer loan APRs at 36% and recently strengthened anti-evasion provisions to protect borrowers from predatory lending practices.",
+    "keyPoints": [
+      "Washington caps all consumer loans at 36% APR including all fees",
+      "The 2024 Predatory Loan Prevention Act closed loopholes used to evade rate caps",
+      "High-cost traditional title loans (300%+ APR) are effectively prohibited",
+      "All lenders must be licensed with the Washington Department of Financial Institutions",
+      "Rent-a-bank schemes and out-of-state evasion tactics are now clearly prohibited"
+    ],
+    "regulatoryBody": "Washington Department of Financial Institutions (DFI)",
+    "regulatoryUrl": "https://dfi.wa.gov",
+    "disclaimer": "This information is for general guidance only and may not reflect the most current legal developments. Laws and regulations change frequently. Consult with a licensed attorney or contact the Washington Department of Financial Institutions for the most accurate and up-to-date information."
+  },
+
+  "localReviews": {
+    "headline": "What Our Spokane Customers Say",
+    "locationId": "spokane-wa",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "Jennifer K.",
+        "rating": 5,
+        "text": "The Spokane team was very professional. They explained the Washington state lending laws and made sure I understood the 36% APR cap.",
+        "date": "2026-01-21"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Spokane location? We also serve:",
+    "cities": [
+      {"name": "Seattle", "slug": "seattle", "url": "/locations/washington/seattle", "distanceMiles": 280}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Spokane location?",
+      "answer": "Our Spokane branch is located at 801 W Riverside Avenue, Suite 100, right across from Riverfront Park. Take I-90 Exit 280 for the quickest route."
+    },
+    {
+      "question": "What is the maximum interest rate in Washington?",
+      "answer": "Washington caps all consumer loans at 36% APR, including all fees. This is one of the strongest consumer protection laws in the country."
+    },
+    {
+      "question": "What is the 2024 Predatory Loan Prevention Act?",
+      "answer": "Washington's 2024 law (SSB 6025) closed loopholes that some lenders used to evade the state's rate caps. It established clear true lender rules and prohibited rent-a-bank arrangements."
+    },
+    {
+      "question": "Do I need an appointment at the Spokane location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Spokane branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Spokane?",
+    "subheadline": "Visit our Riverside Avenue location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=spokane-wa"
+    },
+    "secondaryCta": {
+      "text": "Call (509) 555-0823",
+      "url": "tel:+15095550823"
+    },
+    "address": "801 W Riverside Avenue, Suite 100, Spokane, WA 99201"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Spokane",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "801 W Riverside Avenue, Suite 100",
+      "addressLocality": "Spokane",
+      "addressRegion": "WA",
+      "postalCode": "99201",
+      "addressCountry": "US"
+    },
+    "telephone": "+15095550823",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.6671,
+      "longitude": -117.433
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Spokane"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Washington", "url": "/locations/washington"},
+    {"label": "Spokane", "url": "/locations/washington/spokane"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1578321272176-b7bbc0679853?w=1200",
+      "alt": "Kasper Title Loans Spokane branch exterior",
+      "caption": "Our Spokane location on Riverside Avenue"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

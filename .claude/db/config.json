@@ -1,0 +1,13 @@
+{
+  "host": "localhost",
+  "port": 13247,
+  "database": "cities_db",
+  "user": "postgres",
+  "password": "password",
+  "tables": {
+    "cities": "uscities",
+    "localFacts": "city_local_facts",
+    "stateCompliance": "state_compliance",
+    "neuralMesh": "neural_mesh"
+  }
+}

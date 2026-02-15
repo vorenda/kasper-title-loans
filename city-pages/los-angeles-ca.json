@@ -1,0 +1,226 @@
+{
+  "id": "los-angeles-ca",
+  "city": "Los Angeles",
+  "slug": "los-angeles",
+  "state": "California",
+  "stateCode": "CA",
+  "stateSlug": "california",
+  "countyName": "Los Angeles County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Los Angeles, CA | Fast Cash at Hollywood Branch",
+    "metaDescription": "Need cash today? Visit our Los Angeles branch near Griffith Observatory. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/california/los-angeles",
+    "keywords": ["title loans los angeles", "los angeles title loans", "car title loans los angeles ca", "title loan near me los angeles"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Los Angeles, CA",
+    "subheadline": "Trusted lending at our Hollywood location",
+    "ctaText": "Apply Now for Los Angeles Cash",
+    "ctaUrl": "/apply?location=los-angeles-ca",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=34.1141,-118.4068"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Los Angeles",
+    "directions": "We are conveniently located at 6801 Hollywood Boulevard, Suite 210, right across from Griffith Observatory and just down the road from the Hollywood Sign. If you are taking I-405, take Exit 53 (Sunset Blvd - Hollywood).",
+    "landmarks": ["Griffith Observatory", "Hollywood Sign"],
+    "highway": "I-405 (San Diego Freeway)",
+    "exit": "Exit 53 (Sunset Blvd - Hollywood)",
+    "neighborhoodName": "Hollywood",
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "10:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3304.9!2d-118.4068!3d34.1141!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Los Angeles",
+    "street": "6801 Hollywood Boulevard, Suite 210",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zip": "90028",
+    "phone": "(213) 555-0147",
+    "formattedPhone": "+12135550147",
+    "formattedAddress": "6801 Hollywood Boulevard, Suite 210, Los Angeles, CA 90028",
+    "coordinates": {
+      "latitude": 34.1141,
+      "longitude": -118.4068
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=34.1141,-118.4068"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Los Angeles?",
+    "intro": "While most customers in Los Angeles County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in California",
+    "content": "Residents of Los Angeles benefit from California's strong consumer protection laws enforced by the Department of Financial Protection and Innovation (DFPI).",
+    "keyPoints": [
+      "California caps title loan interest at 30% APR",
+      "Minimum loan amount is $2,500",
+      "All lenders must be licensed by DFPI",
+      "No prepayment penalties allowed",
+      "Lenders must provide clear disclosure of all costs",
+      "Verify lender license at dfpi.ca.gov before signing"
+    ],
+    "regulatoryBody": "California Department of Financial Protection and Innovation (DFPI)",
+    "regulatoryUrl": "https://dfpi.ca.gov",
+    "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the California DFPI at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date information before making any financial decisions."
+  },
+
+  "localReviews": {
+    "headline": "What Our Los Angeles Customers Say",
+    "locationId": "los-angeles-ca",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "Maria G.",
+        "rating": 5,
+        "text": "Great experience at the Hollywood location. They explained everything about California's title loan laws clearly.",
+        "date": "2026-01-20"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Los Angeles location? We also serve:",
+    "cities": [
+      {"name": "San Francisco", "slug": "san-francisco", "url": "/locations/california/san-francisco", "distanceMiles": 383}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Los Angeles location?",
+      "answer": "Our Los Angeles branch is located at 6801 Hollywood Boulevard, Suite 210, right across from Griffith Observatory. Take I-405 Exit 53 (Sunset Blvd) for the quickest route."
+    },
+    {
+      "question": "What are the title loan requirements in California?",
+      "answer": "California requires a minimum loan amount of $2,500 for title loans. You'll need a clear vehicle title, government ID, proof of income, and your vehicle for inspection."
+    },
+    {
+      "question": "What is the maximum interest rate in California?",
+      "answer": "California caps title loan interest at 30% APR. All costs must be clearly disclosed before you sign any agreement."
+    },
+    {
+      "question": "Do I need an appointment at the Los Angeles location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Los Angeles branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Los Angeles?",
+    "subheadline": "Visit our Hollywood Boulevard location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=los-angeles-ca"
+    },
+    "secondaryCta": {
+      "text": "Call (213) 555-0147",
+      "url": "tel:+12135550147"
+    },
+    "address": "6801 Hollywood Boulevard, Suite 210, Los Angeles, CA 90028"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Los Angeles",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6801 Hollywood Boulevard, Suite 210",
+      "addressLocality": "Los Angeles",
+      "addressRegion": "CA",
+      "postalCode": "90028",
+      "addressCountry": "US"
+    },
+    "telephone": "+12135550147",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 34.1141,
+      "longitude": -118.4068
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Los Angeles"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "California", "url": "/locations/california"},
+    {"label": "Los Angeles", "url": "/locations/california/los-angeles"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1515896769750-31548aa180ed?w=1200",
+      "alt": "Kasper Title Loans Los Angeles branch exterior",
+      "caption": "Our Los Angeles location on Hollywood Boulevard"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

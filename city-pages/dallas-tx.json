@@ -1,0 +1,225 @@
+{
+  "id": "dallas-tx",
+  "city": "Dallas",
+  "slug": "dallas",
+  "state": "Texas",
+  "stateCode": "TX",
+  "stateSlug": "texas",
+  "countyName": "Dallas County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Dallas, TX | Fast Cash at Downtown Branch",
+    "metaDescription": "Need cash today? Visit our Dallas branch near Reunion Tower. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/texas/dallas",
+    "keywords": ["title loans dallas", "dallas title loans", "car title loans dallas tx", "title loan near me dallas"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Dallas, TX",
+    "subheadline": "Trusted lending at our Downtown Dallas location",
+    "ctaText": "Apply Now for Dallas Cash",
+    "ctaUrl": "/apply?location=dallas-tx",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=32.7935,-96.7667"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Dallas",
+    "directions": "We are conveniently located at 1700 Commerce Street, Suite 150, right across from Reunion Tower and just down the road from the Dallas Zoo. If you are taking I-35E, take Exit 428 (Downtown).",
+    "landmarks": ["Reunion Tower", "Dallas Zoo"],
+    "highway": "I-35E",
+    "exit": "Exit 428 (Downtown)",
+    "neighborhoodName": "Downtown Dallas",
+    "hours": {
+      "monday": "9:00 AM - 7:00 PM",
+      "tuesday": "9:00 AM - 7:00 PM",
+      "wednesday": "9:00 AM - 7:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3355.5!2d-96.7667!3d32.7935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Dallas",
+    "street": "1700 Commerce Street, Suite 150",
+    "city": "Dallas",
+    "state": "TX",
+    "zip": "75201",
+    "phone": "(214) 555-0189",
+    "formattedPhone": "+12145550189",
+    "formattedAddress": "1700 Commerce Street, Suite 150, Dallas, TX 75201",
+    "coordinates": {
+      "latitude": 32.7935,
+      "longitude": -96.7667
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=32.7935,-96.7667"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Dallas?",
+    "intro": "While most customers in Dallas County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in Texas",
+    "content": "Residents of Dallas are protected by Texas lending regulations administered by the Office of Consumer Credit Commissioner. Texas allows title loans through licensed Credit Access Businesses (CABs).",
+    "keyPoints": [
+      "Texas allows title loans through licensed Credit Access Businesses (CABs)",
+      "There is no state cap on interest rates or CAB fees - rates can exceed 300% APR",
+      "Lenders must provide clear disclosure of all costs before you sign",
+      "You have the right to pay off your loan early without penalty",
+      "If your vehicle is repossessed, the lender must give you notice before selling it"
+    ],
+    "regulatoryBody": "Texas Office of Consumer Credit Commissioner (OCCC)",
+    "regulatoryUrl": "https://occc.texas.gov",
+    "disclaimer": "This information is for general guidance only and may not reflect the most current legal developments. Laws and regulations change frequently. Texas has no interest rate cap for title loans, so carefully review all terms. Consult with a licensed attorney or contact the Texas OCCC for the most accurate and up-to-date information."
+  },
+
+  "localReviews": {
+    "headline": "What Our Dallas Customers Say",
+    "locationId": "dallas-tx",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "Sarah M.",
+        "rating": 5,
+        "text": "The Dallas team was incredibly helpful. They walked me through all the Texas lending requirements and made the process simple.",
+        "date": "2026-01-25"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Dallas location? We also serve:",
+    "cities": [
+      {"name": "Houston", "slug": "houston", "url": "/locations/texas/houston", "distanceMiles": 239}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Dallas location?",
+      "answer": "Our Dallas branch is located at 1700 Commerce Street, Suite 150, right across from Reunion Tower. Take I-35E Exit 428 for the quickest route."
+    },
+    {
+      "question": "Are there interest rate caps in Texas?",
+      "answer": "Texas does not have interest rate caps for title loans. Rates can exceed 300% APR, so carefully review all terms and the total cost of the loan before signing."
+    },
+    {
+      "question": "What is a Credit Access Business (CAB)?",
+      "answer": "In Texas, title loans are offered through licensed Credit Access Businesses that broker loans from third-party lenders. The CAB charges fees for arranging the loan."
+    },
+    {
+      "question": "Do I need an appointment at the Dallas location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Dallas branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Dallas?",
+    "subheadline": "Visit our Commerce Street location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=dallas-tx"
+    },
+    "secondaryCta": {
+      "text": "Call (214) 555-0189",
+      "url": "tel:+12145550189"
+    },
+    "address": "1700 Commerce Street, Suite 150, Dallas, TX 75201"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Dallas",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1700 Commerce Street, Suite 150",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75201",
+      "addressCountry": "US"
+    },
+    "telephone": "+12145550189",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 32.7935,
+      "longitude": -96.7667
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Dallas"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Texas", "url": "/locations/texas"},
+    {"label": "Dallas", "url": "/locations/texas/dallas"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1200",
+      "alt": "Kasper Title Loans Dallas branch exterior",
+      "caption": "Our Dallas location on Commerce Street"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

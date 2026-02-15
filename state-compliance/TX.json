@@ -1,0 +1,81 @@
+{
+  "stateCode": "TX",
+  "stateName": "Texas",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2026-02-15",
+  "_fromCache": true,
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Title Loans (CAB Model)",
+    "restrictions": "Must operate as Credit Access Business (CAB)",
+    "notes": "Texas allows title loans through the Credit Access Business (CAB) model where businesses broker loans from third-party lenders. The CAB charges fees for arranging the loan, allowing effective rates far exceeding typical usury limits. The OCCC regulates CABs, not the actual lenders."
+  },
+  "regulations": {
+    "maxAPR": "No state cap (typically 100-300%+ effective APR)",
+    "maxLoanTerm": "No state limit",
+    "minLoanTerm": "No state minimum",
+    "maxLoanAmount": "No state limit (based on vehicle value)",
+    "minLoanAmount": "No state minimum",
+    "rolloverLimit": "No limit under CAB model",
+    "allowsRollover": true,
+    "coolingOffPeriod": "None required",
+    "databaseRequired": false,
+    "paymentPlanRequired": false
+  },
+  "fees": {
+    "maxNSFFee": "As specified in agreement",
+    "otherFees": "CAB fees typically 10-25% of loan amount per month",
+    "maxLatePaymentFee": "5% of payment or $7.50 (whichever greater)",
+    "maxOriginationFee": "No cap on CAB fees"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "Credit Access Business (CAB) License",
+    "regulatoryUrl": "https://occc.texas.gov",
+    "regulatoryBody": "Texas Office of Consumer Credit Commissioner (OCCC)",
+    "verificationUrl": "https://occc.texas.gov/industry/cab/"
+  },
+  "consumerProtections": {
+    "rightToRescind": {
+      "notes": "No state-mandated rescission period",
+      "period": "N/A",
+      "available": false
+    },
+    "collectionRules": {
+      "gracePeriod": "10 days after default before repossession",
+      "canRepossess": true,
+      "deficiencyBalance": "Can pursue deficiency judgment",
+      "repossessionNotice": "Required before sale"
+    },
+    "prohibitedPractices": [
+      "Criminal prosecution threats for non-payment",
+      "Contacting employer about debt (with exceptions)",
+      "Misrepresenting loan terms or CAB fees"
+    ],
+    "requiredDisclosures": [
+      "Total cost of loan including CAB fees",
+      "Annual Percentage Rate (APR)",
+      "Payment schedule",
+      "CAB fee disclosure (separate from loan terms)",
+      "Right to payoff early without penalty"
+    ]
+  },
+  "cityPageContent": {
+    "intro": "Residents of {{city}} are protected by Texas lending regulations administered by the Office of Consumer Credit Commissioner. Texas allows title loans through licensed Credit Access Businesses (CABs).",
+    "headline": "Understanding Title Loan Laws in Texas",
+    "keyPoints": [
+      "Texas allows title loans through licensed Credit Access Businesses (CABs)",
+      "There is no state cap on interest rates or CAB fees - rates can exceed 300% APR",
+      "Lenders must provide clear disclosure of all costs before you sign",
+      "You have the right to pay off your loan early without penalty",
+      "If your vehicle is repossessed, the lender must give you notice before selling it"
+    ],
+    "disclaimer": "This information is for general guidance only and may not reflect the most current legal developments. Laws and regulations change frequently. Texas has no interest rate cap for title loans, so carefully review all terms. Consult with a licensed attorney or contact the Texas OCCC for the most accurate and up-to-date information."
+  },
+  "researchSources": [
+    "Texas Finance Code Chapter 393 (Credit Services Organizations)",
+    "Texas Office of Consumer Credit Commissioner (OCCC)",
+    "Texas Constitution Article 16, Section 11",
+    "National Consumer Law Center Reports"
+  ]
+}

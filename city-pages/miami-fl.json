@@ -1,0 +1,227 @@
+{
+  "id": "miami-fl",
+  "city": "Miami",
+  "slug": "miami",
+  "state": "Florida",
+  "stateCode": "FL",
+  "stateSlug": "florida",
+  "countyName": "Miami-Dade County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Miami, FL | Fast Cash at Brickell Branch",
+    "metaDescription": "Need cash today? Visit our Miami branch near Wynwood Walls. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/florida/miami",
+    "keywords": ["title loans miami", "miami title loans", "car title loans miami fl", "title loan near me miami"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Miami, FL",
+    "subheadline": "Trusted lending at our Brickell location",
+    "ctaText": "Apply Now for Miami Cash",
+    "ctaUrl": "/apply?location=miami-fl",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=25.784,-80.2101"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Miami",
+    "directions": "We are conveniently located at 1200 Brickell Avenue, Suite 800, right across from Wynwood Walls and just down the road from the Art Deco Historic District. If you are taking I-95, take Exit 12 (Downtown Miami).",
+    "landmarks": ["Wynwood Walls", "Art Deco Historic District"],
+    "highway": "I-95 (Atlantic Coast Freeway)",
+    "exit": "Exit 12 (Downtown Miami)",
+    "neighborhoodName": "Brickell",
+    "hours": {
+      "monday": "9:00 AM - 7:00 PM",
+      "tuesday": "9:00 AM - 7:00 PM",
+      "wednesday": "9:00 AM - 7:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.5!2d-80.2101!3d25.784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Miami",
+    "street": "1200 Brickell Avenue, Suite 800",
+    "city": "Miami",
+    "state": "FL",
+    "zip": "33131",
+    "phone": "(305) 555-0634",
+    "formattedPhone": "+13055550634",
+    "formattedAddress": "1200 Brickell Avenue, Suite 800, Miami, FL 33131",
+    "coordinates": {
+      "latitude": 25.784,
+      "longitude": -80.2101
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=25.784,-80.2101"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Miami?",
+    "intro": "While most customers in Miami-Dade County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in Florida",
+    "content": "Residents of Miami are protected by Florida's comprehensive title loan regulations under the Florida Office of Financial Regulation.",
+    "keyPoints": [
+      "30% APR cap on first $2,000",
+      "Licensed by FL OFR",
+      "Written agreement required",
+      "Notice before repossession",
+      "10 days notice before sale",
+      "Surplus returned within 30 days",
+      "Right to prepay without penalty"
+    ],
+    "regulatoryBody": "Florida Office of Financial Regulation (OFR)",
+    "regulatoryUrl": "https://www.flofr.gov",
+    "disclaimer": "For educational purposes only. Consult FL OFR at www.flofr.gov or (850) 487-9687"
+  },
+
+  "localReviews": {
+    "headline": "What Our Miami Customers Say",
+    "locationId": "miami-fl",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "Carlos R.",
+        "rating": 5,
+        "text": "Excellent service at the Brickell location. They explained Florida's title loan laws and the 30% APR cap clearly.",
+        "date": "2026-01-23"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Miami location? We also serve:",
+    "cities": [
+      {"name": "Tampa", "slug": "tampa", "url": "/locations/florida/tampa", "distanceMiles": 280}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Miami location?",
+      "answer": "Our Miami branch is located at 1200 Brickell Avenue, Suite 800, right across from Wynwood Walls. Take I-95 Exit 12 for the quickest route."
+    },
+    {
+      "question": "What is the maximum interest rate in Florida?",
+      "answer": "Florida caps title loan interest at 30% APR on the first $2,000, 24% on amounts between $2,000-$3,000, and 18% on amounts over $3,000."
+    },
+    {
+      "question": "What protections do Florida borrowers have?",
+      "answer": "Florida requires written notice before repossession, 10 days notice before vehicle sale, and any surplus from the sale must be returned within 30 days."
+    },
+    {
+      "question": "Do I need an appointment at the Miami location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Miami branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Miami?",
+    "subheadline": "Visit our Brickell Avenue location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=miami-fl"
+    },
+    "secondaryCta": {
+      "text": "Call (305) 555-0634",
+      "url": "tel:+13055550634"
+    },
+    "address": "1200 Brickell Avenue, Suite 800, Miami, FL 33131"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Miami",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1200 Brickell Avenue, Suite 800",
+      "addressLocality": "Miami",
+      "addressRegion": "FL",
+      "postalCode": "33131",
+      "addressCountry": "US"
+    },
+    "telephone": "+13055550634",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.784,
+      "longitude": -80.2101
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Miami"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Florida", "url": "/locations/florida"},
+    {"label": "Miami", "url": "/locations/florida/miami"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1506966953602-c20cc11f75e3?w=1200",
+      "alt": "Kasper Title Loans Miami branch exterior",
+      "caption": "Our Miami location on Brickell Avenue"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

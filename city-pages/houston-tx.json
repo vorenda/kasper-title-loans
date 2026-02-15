@@ -1,0 +1,225 @@
+{
+  "id": "houston-tx",
+  "city": "Houston",
+  "slug": "houston",
+  "state": "Texas",
+  "stateCode": "TX",
+  "stateSlug": "texas",
+  "countyName": "Harris County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in Houston, TX | Fast Cash at Galleria Branch",
+    "metaDescription": "Need cash today? Visit our Houston branch near Space Center Houston. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/texas/houston",
+    "keywords": ["title loans houston", "houston title loans", "car title loans houston tx", "title loan near me houston"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in Houston, TX",
+    "subheadline": "Trusted lending at our Galleria location",
+    "ctaText": "Apply Now for Houston Cash",
+    "ctaUrl": "/apply?location=houston-tx",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=29.786,-95.3885"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in Houston",
+    "directions": "We are conveniently located at 5085 Westheimer Road, Suite 300, right across from The Galleria and just down the road from Buffalo Bayou Park. If you are taking I-10, take Exit 767 (Downtown).",
+    "landmarks": ["The Galleria", "Buffalo Bayou Park"],
+    "highway": "I-10",
+    "exit": "Exit 767 (Downtown)",
+    "neighborhoodName": "Uptown Houston",
+    "hours": {
+      "monday": "9:00 AM - 7:00 PM",
+      "tuesday": "9:00 AM - 7:00 PM",
+      "wednesday": "9:00 AM - 7:00 PM",
+      "thursday": "9:00 AM - 7:00 PM",
+      "friday": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3463.5!2d-95.3885!3d29.786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of Houston",
+    "street": "5085 Westheimer Road, Suite 300",
+    "city": "Houston",
+    "state": "TX",
+    "zip": "77056",
+    "phone": "(713) 555-0342",
+    "formattedPhone": "+17135550342",
+    "formattedAddress": "5085 Westheimer Road, Suite 300, Houston, TX 77056",
+    "coordinates": {
+      "latitude": 29.786,
+      "longitude": -95.3885
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=29.786,-95.3885"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in Houston?",
+    "intro": "While most customers in Harris County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in Texas",
+    "content": "Residents of Houston are protected by Texas lending regulations administered by the Office of Consumer Credit Commissioner. Texas allows title loans through licensed Credit Access Businesses (CABs).",
+    "keyPoints": [
+      "Texas allows title loans through licensed Credit Access Businesses (CABs)",
+      "There is no state cap on interest rates or CAB fees - rates can exceed 300% APR",
+      "Lenders must provide clear disclosure of all costs before you sign",
+      "You have the right to pay off your loan early without penalty",
+      "If your vehicle is repossessed, the lender must give you notice before selling it"
+    ],
+    "regulatoryBody": "Texas Office of Consumer Credit Commissioner (OCCC)",
+    "regulatoryUrl": "https://occc.texas.gov",
+    "disclaimer": "This information is for general guidance only and may not reflect the most current legal developments. Laws and regulations change frequently. Texas has no interest rate cap for title loans, so carefully review all terms. Consult with a licensed attorney or contact the Texas OCCC for the most accurate and up-to-date information."
+  },
+
+  "localReviews": {
+    "headline": "What Our Houston Customers Say",
+    "locationId": "houston-tx",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "James W.",
+        "rating": 5,
+        "text": "Fast and professional service at the Houston location. They explained all the Texas lending laws clearly before I signed.",
+        "date": "2026-01-22"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our Houston location? We also serve:",
+    "cities": [
+      {"name": "Dallas", "slug": "dallas", "url": "/locations/texas/dallas", "distanceMiles": 239}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your Houston location?",
+      "answer": "Our Houston branch is located at 5085 Westheimer Road, Suite 300, right across from The Galleria. Take I-10 Exit 767 for the quickest route."
+    },
+    {
+      "question": "Are there interest rate caps in Texas?",
+      "answer": "Texas does not have interest rate caps for title loans. Rates can exceed 300% APR, so carefully review all terms and the total cost of the loan before signing."
+    },
+    {
+      "question": "What is a Credit Access Business (CAB)?",
+      "answer": "In Texas, title loans are offered through licensed Credit Access Businesses that broker loans from third-party lenders. The CAB charges fees for arranging the loan."
+    },
+    {
+      "question": "Do I need an appointment at the Houston location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the Houston branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in Houston?",
+    "subheadline": "Visit our Westheimer Road location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=houston-tx"
+    },
+    "secondaryCta": {
+      "text": "Call (713) 555-0342",
+      "url": "tel:+17135550342"
+    },
+    "address": "5085 Westheimer Road, Suite 300, Houston, TX 77056"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of Houston",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5085 Westheimer Road, Suite 300",
+      "addressLocality": "Houston",
+      "addressRegion": "TX",
+      "postalCode": "77056",
+      "addressCountry": "US"
+    },
+    "telephone": "+17135550342",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 29.786,
+      "longitude": -95.3885
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Houston"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "Texas", "url": "/locations/texas"},
+    {"label": "Houston", "url": "/locations/texas/houston"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1530089711124-9ca31fb9e863?w=1200",
+      "alt": "Kasper Title Loans Houston branch exterior",
+      "caption": "Our Houston location on Westheimer Road"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

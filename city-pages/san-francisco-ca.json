@@ -1,0 +1,226 @@
+{
+  "id": "san-francisco-ca",
+  "city": "San Francisco",
+  "slug": "san-francisco",
+  "state": "California",
+  "stateCode": "CA",
+  "stateSlug": "california",
+  "countyName": "San Francisco County",
+  "serviceNiche": "Title Loans",
+
+  "seo": {
+    "title": "Title Loans in San Francisco, CA | Fast Cash at Market Street Branch",
+    "metaDescription": "Need cash today? Visit our San Francisco branch near the Golden Gate Bridge. We accept cars, trucks, and RVs. Get approved in 30 minutes.",
+    "canonicalUrl": "/locations/california/san-francisco",
+    "keywords": ["title loans san francisco", "san francisco title loans", "car title loans san francisco ca", "title loan near me san francisco"]
+  },
+
+  "hero": {
+    "h1": "Fast Title Loans in San Francisco, CA",
+    "subheadline": "Trusted lending at our Financial District location",
+    "ctaText": "Apply Now for San Francisco Cash",
+    "ctaUrl": "/apply?location=san-francisco-ca",
+    "secondaryCta": {
+      "text": "Get Directions",
+      "url": "https://maps.google.com/?q=37.7558,-122.4449"
+    }
+  },
+
+  "localProof": {
+    "headline": "Where to Find Us in San Francisco",
+    "directions": "We are conveniently located at 555 Market Street, Suite 400, right across from the Transamerica Pyramid and just down the road from the historic Cable Cars. If you are taking US-101, take Exit 428 (Golden Gate Bridge).",
+    "landmarks": ["Transamerica Pyramid", "Cable Cars"],
+    "highway": "US-101 (Bayshore Freeway)",
+    "exit": "Exit 428 (Golden Gate Bridge)",
+    "neighborhoodName": "Financial District",
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "10:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    },
+    "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.1!2d-122.4449!3d37.7558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1"
+  },
+
+  "nap": {
+    "name": "Kasper Title Loans of San Francisco",
+    "street": "555 Market Street, Suite 400",
+    "city": "San Francisco",
+    "state": "CA",
+    "zip": "94105",
+    "phone": "(415) 555-0298",
+    "formattedPhone": "+14155550298",
+    "formattedAddress": "555 Market Street, Suite 400, San Francisco, CA 94105",
+    "coordinates": {
+      "latitude": 37.7558,
+      "longitude": -122.4449
+    },
+    "googleMapsUrl": "https://www.google.com/maps?q=37.7558,-122.4449"
+  },
+
+  "productLinks": {
+    "headline": "What Vehicles Can You Use for a Loan in San Francisco?",
+    "intro": "While most customers in San Francisco County use their car, we accept a variety of vehicles at this branch:",
+    "services": [
+      {
+        "name": "Car Title Loans",
+        "slug": "car-title-loans",
+        "url": "/services/car-title-loans",
+        "description": "Use your car as collateral",
+        "anchorText": "Car Title Loans"
+      },
+      {
+        "name": "Auto Title Loans",
+        "slug": "auto-title-loans",
+        "url": "/services/auto-title-loans",
+        "description": "Quick cash loans secured by your automobile title",
+        "anchorText": "Auto Title Loans"
+      },
+      {
+        "name": "Motorcycle Title Loans",
+        "slug": "motorcycle-title-loans",
+        "url": "/services/motorcycle-title-loans",
+        "description": "Bring your bike for an appraisal",
+        "anchorText": "Motorcycle Title Loans"
+      },
+      {
+        "name": "Same Day Title Loans",
+        "slug": "same-day-title-loans",
+        "url": "/services/same-day-title-loans",
+        "description": "Emergency title loans with fast funding",
+        "anchorText": "Same Day Title Loans"
+      },
+      {
+        "name": "Bad Credit Title Loans",
+        "slug": "bad-credit-title-loans",
+        "url": "/services/bad-credit-title-loans",
+        "description": "Approval based on vehicle value, not credit score",
+        "anchorText": "Bad Credit Title Loans"
+      }
+    ]
+  },
+
+  "stateCompliance": {
+    "headline": "Understanding Title Loan Laws in California",
+    "content": "Residents of San Francisco benefit from California's strong consumer protection laws enforced by the Department of Financial Protection and Innovation (DFPI).",
+    "keyPoints": [
+      "California caps title loan interest at 30% APR",
+      "Minimum loan amount is $2,500",
+      "All lenders must be licensed by DFPI",
+      "No prepayment penalties allowed",
+      "Lenders must provide clear disclosure of all costs",
+      "Verify lender license at dfpi.ca.gov before signing"
+    ],
+    "regulatoryBody": "California Department of Financial Protection and Innovation (DFPI)",
+    "regulatoryUrl": "https://dfpi.ca.gov",
+    "disclaimer": "This information is for general educational purposes only and may not reflect the most current legal developments. Laws and regulations change frequently. Always consult with a licensed attorney or contact the California DFPI at (866) 275-2677 or visit dfpi.ca.gov for the most accurate and up-to-date information before making any financial decisions."
+  },
+
+  "localReviews": {
+    "headline": "What Our San Francisco Customers Say",
+    "locationId": "san-francisco-ca",
+    "reviewSource": "Google Business Profile",
+    "showWidget": true,
+    "placeholder": [
+      {
+        "name": "David L.",
+        "rating": 5,
+        "text": "Excellent service at the Market Street location. They were transparent about all the fees and California's lending laws.",
+        "date": "2026-01-18"
+      }
+    ]
+  },
+
+  "nearbyLocations": {
+    "headline": "Also Serving Nearby Cities",
+    "intro": "Can't make it to our San Francisco location? We also serve:",
+    "cities": [
+      {"name": "Los Angeles", "slug": "los-angeles", "url": "/locations/california/los-angeles", "distanceMiles": 383}
+    ]
+  },
+
+  "faq": [
+    {
+      "question": "Where is your San Francisco location?",
+      "answer": "Our San Francisco branch is located at 555 Market Street, Suite 400, right across from the Transamerica Pyramid. Take US-101 Exit 428 for the quickest route."
+    },
+    {
+      "question": "What are the title loan requirements in California?",
+      "answer": "California requires a minimum loan amount of $2,500 for title loans. You'll need a clear vehicle title, government ID, proof of income, and your vehicle for inspection."
+    },
+    {
+      "question": "What is the maximum interest rate in California?",
+      "answer": "California caps title loan interest at 30% APR. All costs must be clearly disclosed before you sign any agreement."
+    },
+    {
+      "question": "Do I need an appointment at the San Francisco location?",
+      "answer": "No appointment needed! Walk-ins are welcome. However, you can apply online first to speed up the process."
+    },
+    {
+      "question": "What do I need to bring to the San Francisco branch?",
+      "answer": "Bring your vehicle, clear title in your name, valid government ID, and proof of income. We'll handle the rest."
+    }
+  ],
+
+  "ctaSection": {
+    "headline": "Ready to Get Cash in San Francisco?",
+    "subheadline": "Visit our Market Street location or apply online now",
+    "primaryCta": {
+      "text": "Apply Now",
+      "url": "/apply?location=san-francisco-ca"
+    },
+    "secondaryCta": {
+      "text": "Call (415) 555-0298",
+      "url": "tel:+14155550298"
+    },
+    "address": "555 Market Street, Suite 400, San Francisco, CA 94105"
+  },
+
+  "schema": {
+    "@type": "FinancialService",
+    "@context": "https://schema.org",
+    "name": "Kasper Title Loans of San Francisco",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "555 Market Street, Suite 400",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "postalCode": "94105",
+      "addressCountry": "US"
+    },
+    "telephone": "+14155550298",
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.7558,
+      "longitude": -122.4449
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "San Francisco"
+    }
+  },
+
+  "breadcrumbs": [
+    {"label": "Home", "url": "/"},
+    {"label": "Locations", "url": "/locations"},
+    {"label": "California", "url": "/locations/california"},
+    {"label": "San Francisco", "url": "/locations/california/san-francisco"}
+  ],
+
+  "images": {
+    "hero": {
+      "url": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1200",
+      "alt": "Kasper Title Loans San Francisco branch exterior",
+      "caption": "Our San Francisco location on Market Street"
+    }
+  },
+
+  "metadata": {
+    "generatedAt": "2026-02-15T12:00:00Z",
+    "generator": "city-page-generator",
+    "version": "2.0"
+  }
+}

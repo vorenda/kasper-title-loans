@@ -1,0 +1,82 @@
+{
+  "stateCode": "WA",
+  "stateName": "Washington",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2026-02-15",
+  "_fromCache": true,
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Consumer Loans (Strictly Regulated)",
+    "restrictions": "Subject to 36% APR cap and anti-evasion provisions",
+    "notes": "Washington has strict consumer lending laws with a 36% APR cap. In 2024, the state significantly strengthened protections with SSB 6025 (Predatory Loan Prevention Act), which closed rent-a-bank loopholes and established true lender rules. Traditional high-cost title loans are effectively prohibited under these caps."
+  },
+  "regulations": {
+    "maxAPR": "36% APR cap (all-inclusive)",
+    "maxLoanTerm": "As appropriate for loan size",
+    "minLoanTerm": "No state minimum",
+    "maxLoanAmount": "Based on ability to repay",
+    "minLoanAmount": "No state minimum",
+    "rolloverLimit": "Limited/Prohibited",
+    "allowsRollover": false,
+    "coolingOffPeriod": "May be required",
+    "databaseRequired": false,
+    "paymentPlanRequired": true
+  },
+  "fees": {
+    "maxNSFFee": "Limited by statute",
+    "otherFees": "All fees must be included in APR calculation",
+    "maxLatePaymentFee": "Limited by statute",
+    "maxOriginationFee": "Included in 36% APR cap"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "Consumer Loan License",
+    "regulatoryUrl": "https://dfi.wa.gov/",
+    "regulatoryBody": "Washington Department of Financial Institutions (DFI)",
+    "verificationUrl": "https://dfi.wa.gov/consumer/lookup"
+  },
+  "consumerProtections": {
+    "rightToRescind": {
+      "notes": "Strong consumer protections under state law",
+      "period": "As provided by law",
+      "available": true
+    },
+    "collectionRules": {
+      "gracePeriod": "As specified in agreement",
+      "canRepossess": true,
+      "deficiencyBalance": "Limited by state law",
+      "repossessionNotice": "Required by statute"
+    },
+    "prohibitedPractices": [
+      "Charging rates exceeding 36% APR",
+      "Rent-a-bank arrangements to evade rate caps",
+      "Choice of law provisions to circumvent Washington law",
+      "Unlicensed lending to Washington residents"
+    ],
+    "requiredDisclosures": [
+      "Total cost of loan including all fees",
+      "All-inclusive APR disclosure",
+      "Payment schedule",
+      "Consequences of default",
+      "License number and DFI contact information"
+    ]
+  },
+  "cityPageContent": {
+    "intro": "Residents of {{city}} benefit from Washington's strong consumer protection laws. The state caps consumer loan APRs at 36% and recently strengthened anti-evasion provisions to protect borrowers from predatory lending practices.",
+    "headline": "Understanding Consumer Loan Laws in Washington State",
+    "keyPoints": [
+      "Washington caps all consumer loans at 36% APR including all fees",
+      "The 2024 Predatory Loan Prevention Act closed loopholes used to evade rate caps",
+      "High-cost traditional title loans (300%+ APR) are effectively prohibited",
+      "All lenders must be licensed with the Washington Department of Financial Institutions",
+      "Rent-a-bank schemes and out-of-state evasion tactics are now clearly prohibited"
+    ],
+    "disclaimer": "This information is for general guidance only and may not reflect the most current legal developments. Laws and regulations change frequently. Consult with a licensed attorney or contact the Washington Department of Financial Institutions for the most accurate and up-to-date information."
+  },
+  "researchSources": [
+    "Washington Consumer Loan Act",
+    "Washington Department of Financial Institutions (DFI)",
+    "Washington SSB 6025 (2024 True Lender Law)",
+    "National Consumer Law Center Reports"
+  ]
+}

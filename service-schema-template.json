@@ -1,0 +1,582 @@
+{
+  "schemaVersion": "1.0",
+  "serviceNiche": "Title Loans",
+  "isYMYL": true,
+  "totalServices": 8,
+  "lastUpdated": "2026-02-15",
+  "dataSource": "Jina AI research from TitleMax, ACE Cash Express, Advance America, TitleBucks, LoanMart, Speedy Cash",
+
+  "services": [
+    {
+      "name": "Car Title Loans",
+      "slug": "car-title-loans",
+      "category": "primary",
+      "description": "Borrow money using your vehicle's title as collateral. Keep driving while you repay.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "Same day"
+    },
+    {
+      "name": "Auto Title Loans",
+      "slug": "auto-title-loans",
+      "category": "primary",
+      "description": "Quick cash loans secured by your automobile title with flexible repayment terms.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "Same day"
+    },
+    {
+      "name": "Online Title Loans",
+      "slug": "online-title-loans",
+      "category": "digital",
+      "description": "Apply for a title loan online from the comfort of your home with fast digital approval.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "Same day to 24 hours"
+    },
+    {
+      "name": "Same Day Title Loans",
+      "slug": "same-day-title-loans",
+      "category": "emergency",
+      "description": "Emergency title loans with funding in as little as 30 minutes for urgent financial needs.",
+      "isEmergency": true,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "30 minutes to same day"
+    },
+    {
+      "name": "Title Loan Refinancing",
+      "slug": "title-loan-refinancing",
+      "category": "refinance",
+      "description": "Refinance your existing title loan for better rates and lower monthly payments.",
+      "isEmergency": false,
+      "loanAmounts": "Based on existing loan",
+      "approvalTime": "Same day"
+    },
+    {
+      "name": "Motorcycle Title Loans",
+      "slug": "motorcycle-title-loans",
+      "category": "vehicle-specific",
+      "description": "Use your motorcycle title as collateral to secure a quick cash loan.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $5,000+",
+      "approvalTime": "Same day"
+    },
+    {
+      "name": "Bad Credit Title Loans",
+      "slug": "bad-credit-title-loans",
+      "category": "credit-flexible",
+      "description": "Title loans available regardless of credit history. Approval based on vehicle value and income.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "Same day"
+    },
+    {
+      "name": "Title Pawns",
+      "slug": "title-pawns",
+      "category": "pawn",
+      "description": "Pawn your vehicle title for immediate cash with flexible redemption options.",
+      "isEmergency": false,
+      "loanAmounts": "$100 - $10,000+",
+      "approvalTime": "Same day"
+    }
+  ],
+
+  "ctaConfiguration": {
+    "primaryCtaUrl": "/apply",
+    "primaryCtaText": "Apply Now",
+    "secondaryCtaUrl": "/sda",
+    "secondaryCtaText": "Check If You Qualify",
+    "phoneCtaText": "Call Now",
+    "note": "YMYL lending services use /apply with ApplyWizard and Salesforce iframe integration"
+  },
+
+  "trustSignals": {
+    "required": true,
+    "elements": [
+      "State licensing information",
+      "NMLS registration number",
+      "Consumer protection disclosures",
+      "Military Lending Act compliance",
+      "APR disclosure requirements",
+      "Repayment terms clarity",
+      "No prepayment penalty guarantee"
+    ]
+  },
+
+  "complianceRequirements": {
+    "isYMYL": true,
+    "requiredDisclosures": [
+      "APR disclosure",
+      "Total cost of loan",
+      "Repayment schedule",
+      "Late payment consequences",
+      "Repossession warning",
+      "State-specific regulations",
+      "Military Lending Act notice"
+    ],
+    "prohibitedClaims": [
+      "Guaranteed approval",
+      "No income verification required (varies by state)",
+      "Specific APR rates without proper disclosure"
+    ]
+  },
+
+  "examples": [
+    {
+      "id": "car-title-loans-austin",
+      "service": "Car Title Loans",
+      "serviceSlug": "car-title-loans",
+      "location": "Austin",
+      "locationSlug": "austin",
+      "state": "Texas",
+      "stateSlug": "texas",
+      "serviceNiche": "Title Loans",
+
+      "pageTitle": "Car Title Loans Austin TX | Get Cash Today | Apply Online",
+      "metaDescription": "Need fast cash in Austin, TX? Get a car title loan up to $10,000 with same-day approval. Keep driving your car. Bad credit OK. Apply online now!",
+      "heroHeadline": "Austin Car Title Loans - Get Cash in Minutes",
+      "heroSubheadline": "Use Your Vehicle Title to Get Up to $10,000 Today",
+
+      "description": "When you need fast cash in Austin, Texas, a car title loan can provide the financial relief you're looking for. Our Austin car title loan services allow you to borrow money using your vehicle's title as collateral while you continue driving your car.\n\nThe process is simple and fast. Bring your vehicle, clear title, government ID, and proof of income to our Austin location, and you could walk out with cash in hand the same day. We work with all credit types, so even if you have poor credit or no credit history, you may still qualify for a title loan based on your vehicle's value and ability to repay.\n\nOur Austin title loan team understands that financial emergencies don't wait. That's why we offer quick approvals, competitive rates, and flexible repayment terms designed to fit your budget. Whether you need to cover unexpected medical bills, car repairs, or other urgent expenses, we're here to help Austin residents get the cash they need when they need it most.",
+
+      "shortDescription": "Get fast cash in Austin with a car title loan. Same-day approval, keep your car, bad credit welcome. Borrow up to $10,000 using your vehicle title as collateral.",
+
+      "benefits": [
+        "Same-day cash approval and funding",
+        "Keep driving your vehicle while repaying",
+        "Bad credit and no credit accepted",
+        "Borrow up to $10,000 or more based on vehicle value",
+        "No prepayment penalties",
+        "Flexible repayment terms available",
+        "Quick 15-30 minute application process",
+        "Transparent pricing with no hidden fees"
+      ],
+
+      "process": [
+        {
+          "step": 1,
+          "title": "Apply Online or In-Store",
+          "description": "Start your application online or visit our Austin location. Provide basic information about yourself and your vehicle."
+        },
+        {
+          "step": 2,
+          "title": "Vehicle Inspection",
+          "description": "Bring your vehicle for a quick inspection. We'll assess its value to determine your loan amount."
+        },
+        {
+          "step": 3,
+          "title": "Submit Documents",
+          "description": "Provide your clear vehicle title, government-issued ID, proof of income, and proof of residence."
+        },
+        {
+          "step": 4,
+          "title": "Get Approved",
+          "description": "Receive your loan decision in minutes. We work with all credit types and focus on your vehicle's value."
+        },
+        {
+          "step": 5,
+          "title": "Get Your Cash",
+          "description": "Once approved, receive your cash the same day. You keep your car keys and continue driving."
+        }
+      ],
+
+      "requirements": [
+        "Clear vehicle title in your name",
+        "Government-issued photo ID",
+        "Proof of income (pay stubs, bank statements, benefits)",
+        "Proof of residence (utility bill, lease agreement)",
+        "Vehicle for inspection",
+        "Must be 18 years or older",
+        "Cannot be active-duty military or dependent"
+      ],
+
+      "pricingInfo": "Loan amounts range from $100 to $10,000+ depending on your vehicle's value and state regulations. APR varies by state and loan terms. All rates and fees will be clearly disclosed before you sign any agreement. No prepayment penalties.",
+
+      "serviceArea": "Austin, TX and surrounding Travis County areas",
+      "availability": "Monday-Friday 9AM-7PM, Saturday 9AM-5PM",
+
+      "qualifications": [
+        "Licensed by the Texas Office of Consumer Credit Commissioner",
+        "Registered Credit Access Business (CAB)",
+        "Member of Community Financial Services Association"
+      ],
+      "yearsExperience": "15+ years",
+      "guarantees": [
+        "No prepayment penalty guarantee",
+        "Transparent pricing guarantee",
+        "72-hour satisfaction guarantee (cancel within 72 hours)"
+      ],
+      "emergencyAvailable": true,
+
+      "images": {
+        "heroImage": {
+          "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=1200",
+          "alt": "Car title loan office in Austin, Texas",
+          "caption": "Austin Car Title Loans - Fast Cash When You Need It"
+        },
+        "gallery": [
+          {
+            "url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800",
+            "alt": "Downtown Austin, Texas skyline",
+            "caption": "Serving the Austin, TX community"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800",
+            "alt": "Car used for title loan",
+            "caption": "Use your vehicle as collateral"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800",
+            "alt": "Cash from title loan",
+            "caption": "Get cash the same day"
+          }
+        ]
+      },
+
+      "h2Headings": [
+        "How Car Title Loans Work in Austin, TX",
+        "What You Need to Apply for a Title Loan",
+        "Why Choose Us for Your Austin Title Loan",
+        "Frequently Asked Questions About Title Loans",
+        "Apply for Your Austin Car Title Loan Today"
+      ],
+
+      "faq": [
+        {
+          "question": "How much can I borrow with a car title loan in Austin?",
+          "answer": "The amount you can borrow depends on your vehicle's value and your ability to repay. In Texas, title loans typically range from $100 to $10,000 or more. We'll provide an estimate after inspecting your vehicle."
+        },
+        {
+          "question": "Can I get a title loan with bad credit in Austin?",
+          "answer": "Yes! We work with all credit types. Your approval is primarily based on your vehicle's value and your ability to repay, not your credit score. Many Austin residents with poor or no credit have been approved."
+        },
+        {
+          "question": "How fast can I get my money?",
+          "answer": "The title loan application process takes about 15-30 minutes. If approved, you can receive your cash the same day, often within an hour of approval."
+        },
+        {
+          "question": "Can I still drive my car with a title loan?",
+          "answer": "Absolutely! You keep your car keys and continue driving your vehicle while you repay the loan. We only hold onto your title as collateral."
+        },
+        {
+          "question": "What if I can't make a payment?",
+          "answer": "Contact us immediately if you're having trouble making a payment. We may be able to work with you on payment arrangements. However, failure to repay could result in repossession of your vehicle."
+        },
+        {
+          "question": "Are there any prepayment penalties?",
+          "answer": "No, there are no prepayment penalties. You can pay off your title loan early at any time, and you may save on interest charges by doing so."
+        },
+        {
+          "question": "What documents do I need for a title loan in Austin?",
+          "answer": "You'll need a clear vehicle title in your name, a valid government-issued ID, proof of income, and proof of residence. You'll also need to bring your vehicle for inspection."
+        },
+        {
+          "question": "Do you offer online title loans in Austin?",
+          "answer": "Yes! You can start your application online and get pre-approved. You'll still need to visit our Austin location for vehicle inspection and to complete the process."
+        }
+      ],
+
+      "keywords": [
+        "car title loans",
+        "title loans",
+        "auto title loans",
+        "vehicle title loans",
+        "same day title loans",
+        "fast cash loans",
+        "bad credit title loans"
+      ],
+      "localKeywords": [
+        "car title loans Austin",
+        "title loans Austin TX",
+        "Austin title loans",
+        "title loans near Austin",
+        "Austin car title loan",
+        "Travis County title loans",
+        "title loans Central Texas"
+      ],
+
+      "ctaPhone": "(512) 555-LOAN",
+      "ctaText": "Apply for Your Title Loan Now",
+      "ctaUrl": "/apply",
+      "ctaSecondary": "Check If You Qualify",
+      "ctaSecondaryUrl": "/sda",
+
+      "schemaMarkup": {
+        "@type": "FinancialService",
+        "serviceType": "Car Title Loan",
+        "areaServed": {
+          "@type": "City",
+          "name": "Austin",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      },
+
+      "disclaimers": [
+        "Loan amounts, rates, and terms vary by state and are subject to change. This is not a commitment to lend.",
+        "Title loans are high-cost loans. Please consider all options before applying.",
+        "Active-duty military personnel and their dependents are not eligible for title loans under the Military Lending Act.",
+        "Failure to repay your loan may result in repossession of your vehicle."
+      ]
+    },
+    {
+      "id": "same-day-title-loans-houston",
+      "service": "Same Day Title Loans",
+      "serviceSlug": "same-day-title-loans",
+      "location": "Houston",
+      "locationSlug": "houston",
+      "state": "Texas",
+      "stateSlug": "texas",
+      "serviceNiche": "Title Loans",
+
+      "pageTitle": "Same Day Title Loans Houston TX | Emergency Cash in 30 Min",
+      "metaDescription": "Need emergency cash in Houston? Get same-day title loans with funding in as little as 30 minutes. Keep your car. Bad credit OK. Apply now!",
+      "heroHeadline": "Houston Same Day Title Loans - Emergency Cash Fast",
+      "heroSubheadline": "Get Approved and Funded in as Little as 30 Minutes",
+
+      "description": "When a financial emergency strikes in Houston, you need cash fast. Our same-day title loan services are designed to get you the money you need quickly, often in as little as 30 minutes from approval.\n\nUnlike traditional bank loans that can take days or weeks to process, our Houston same-day title loans provide immediate relief. We understand that emergencies don't wait for business hours or credit checks. That's why we offer a streamlined process that focuses on your vehicle's value rather than your credit history.\n\nWhether you're facing unexpected medical bills, emergency home repairs, or any other urgent expense, our Houston team is ready to help you get the cash you need today. We'll work quickly to assess your vehicle, process your application, and put cash in your hands so you can handle whatever life throws your way.",
+
+      "shortDescription": "Emergency same-day title loans in Houston, TX. Get cash in as little as 30 minutes. Keep driving your car while you repay. Bad credit welcome.",
+
+      "benefits": [
+        "Cash in as little as 30 minutes from approval",
+        "Same-day funding guaranteed for approved loans",
+        "24/7 online application available",
+        "No credit check required for approval",
+        "Keep driving your vehicle",
+        "Flexible repayment options",
+        "Competitive rates for emergency loans",
+        "Professional, fast, and confidential service"
+      ],
+
+      "process": [
+        {
+          "step": 1,
+          "title": "Start Online Now",
+          "description": "Begin your emergency application online or call our Houston hotline. Get pre-qualified in minutes."
+        },
+        {
+          "step": 2,
+          "title": "Quick Vehicle Assessment",
+          "description": "Bring your vehicle for a rapid inspection. We can assess most vehicles in under 10 minutes."
+        },
+        {
+          "step": 3,
+          "title": "Fast Document Review",
+          "description": "Submit your title and basic documents. Our team processes applications immediately."
+        },
+        {
+          "step": 4,
+          "title": "Instant Approval Decision",
+          "description": "Receive your approval decision on the spot. We don't make you wait for emergency cash."
+        },
+        {
+          "step": 5,
+          "title": "Get Cash Immediately",
+          "description": "Walk out with cash in hand. Most customers receive funding within 30 minutes of approval."
+        }
+      ],
+
+      "requirements": [
+        "Clear vehicle title in your name",
+        "Valid government-issued ID",
+        "Proof of income or ability to repay",
+        "Proof of residence",
+        "Vehicle present for quick inspection",
+        "Must be 18 years or older"
+      ],
+
+      "pricingInfo": "Emergency same-day title loans range from $100 to $10,000+ based on vehicle value. Rates and terms vary. All costs disclosed upfront before you commit. No hidden fees.",
+
+      "serviceArea": "Houston, TX and all of Harris County",
+      "availability": "Monday-Saturday 8AM-8PM, Emergency applications accepted 24/7 online",
+
+      "qualifications": [
+        "Licensed Texas Credit Access Business",
+        "OCCC Registered",
+        "A+ Better Business Bureau Rating"
+      ],
+      "yearsExperience": "20+ years serving Houston",
+      "guarantees": [
+        "30-minute funding for approved loans",
+        "No hidden fee guarantee",
+        "72-hour cancellation policy"
+      ],
+      "emergencyAvailable": true,
+
+      "images": {
+        "heroImage": {
+          "url": "https://images.unsplash.com/photo-1444723121867-7a241cacace9?w=1200",
+          "alt": "Houston skyline - emergency title loans",
+          "caption": "Same Day Title Loans in Houston, TX"
+        },
+        "gallery": [
+          {
+            "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800",
+            "alt": "Fast cash funding",
+            "caption": "Emergency cash when you need it"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=800",
+            "alt": "Title loan location",
+            "caption": "Houston title loan services"
+          }
+        ]
+      },
+
+      "h2Headings": [
+        "How Same Day Title Loans Work in Houston",
+        "Why Choose Our Emergency Title Loan Service",
+        "What to Bring for Fast Approval",
+        "Houston Title Loan FAQs",
+        "Get Your Emergency Cash Now"
+      ],
+
+      "faq": [
+        {
+          "question": "How fast can I get cash with a same-day title loan?",
+          "answer": "Most approved customers receive their cash within 30 minutes. The entire process from application to funding typically takes 30-60 minutes."
+        },
+        {
+          "question": "Are same-day title loans available on weekends?",
+          "answer": "Yes! Our Houston locations are open on Saturdays, and you can start your application online 24/7. We process emergency applications as quickly as possible."
+        },
+        {
+          "question": "Do I need good credit for an emergency title loan?",
+          "answer": "No. Our same-day title loans focus on your vehicle's value and your ability to repay, not your credit score. Many customers with poor or no credit are approved."
+        },
+        {
+          "question": "What's the maximum I can borrow for an emergency?",
+          "answer": "Loan amounts depend on your vehicle's value and Texas regulations. Most customers can borrow between $100 and $10,000 or more for true emergencies."
+        },
+        {
+          "question": "Can I get a same-day title loan if I still owe on my car?",
+          "answer": "Generally, your vehicle needs to be paid off and you need to have a clear title. However, in some cases we may be able to pay off your existing loan. Contact us to discuss your situation."
+        }
+      ],
+
+      "keywords": [
+        "same day title loans",
+        "emergency title loans",
+        "fast title loans",
+        "instant title loans",
+        "quick cash title loans",
+        "30 minute title loans"
+      ],
+      "localKeywords": [
+        "same day title loans Houston",
+        "emergency title loans Houston TX",
+        "fast cash Houston",
+        "Houston emergency loans",
+        "Harris County title loans",
+        "quick title loans Houston"
+      ],
+
+      "ctaPhone": "(713) 555-CASH",
+      "ctaText": "Get Emergency Cash Now",
+      "ctaUrl": "/apply",
+      "ctaSecondary": "Check Your Eligibility",
+      "ctaSecondaryUrl": "/sda",
+
+      "schemaMarkup": {
+        "@type": "FinancialService",
+        "serviceType": "Same Day Title Loan",
+        "areaServed": {
+          "@type": "City",
+          "name": "Houston",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      },
+
+      "disclaimers": [
+        "Actual funding time may vary based on application completeness and verification requirements.",
+        "Loan approval subject to vehicle inspection and documentation review.",
+        "This is a high-cost loan product. Consider alternatives before borrowing.",
+        "Active-duty military and dependents are not eligible under the Military Lending Act."
+      ]
+    }
+  ],
+
+  "schemaTemplate": {
+    "id": "string (service-slug-location-slug)",
+    "service": "string",
+    "serviceSlug": "string",
+    "location": "string",
+    "locationSlug": "string",
+    "state": "string",
+    "stateSlug": "string",
+    "serviceNiche": "string (Title Loans)",
+
+    "pageTitle": "string (50-60 chars, SEO optimized)",
+    "metaDescription": "string (150-160 chars, compelling)",
+    "heroHeadline": "string",
+    "heroSubheadline": "string",
+    "description": "string (200-400 words)",
+    "shortDescription": "string (50-100 words)",
+
+    "benefits": ["array of 6-8 benefit strings"],
+    "process": [
+      {
+        "step": "number",
+        "title": "string",
+        "description": "string"
+      }
+    ],
+    "requirements": ["array of requirement strings"],
+
+    "pricingInfo": "string (general guidance, no specific rates)",
+    "serviceArea": "string",
+    "availability": "string",
+
+    "qualifications": ["array of licensing/certification strings"],
+    "yearsExperience": "string",
+    "guarantees": ["array of guarantee strings"],
+    "emergencyAvailable": "boolean",
+
+    "images": {
+      "heroImage": {
+        "url": "string (Unsplash URL)",
+        "alt": "string",
+        "caption": "string"
+      },
+      "gallery": [
+        {
+          "url": "string",
+          "alt": "string",
+          "caption": "string"
+        }
+      ]
+    },
+
+    "h2Headings": ["array of 4-5 H2 heading strings"],
+    "faq": [
+      {
+        "question": "string",
+        "answer": "string"
+      }
+    ],
+    "keywords": ["array of general keywords"],
+    "localKeywords": ["array of local SEO keywords"],
+
+    "ctaPhone": "string (local area code)",
+    "ctaText": "string",
+    "ctaUrl": "/apply (YMYL lending always uses /apply)",
+    "ctaSecondary": "string",
+    "ctaSecondaryUrl": "/sda",
+
+    "schemaMarkup": {
+      "@type": "FinancialService",
+      "serviceType": "string",
+      "areaServed": "object"
+    },
+
+    "disclaimers": ["array of required disclaimer strings"]
+  },
+
+  "antiDoorwayNote": "IMPORTANT: 30 locations = 30 city pages (NOT 240 service x location pages). Each city page includes ALL 8 title loan services. This prevents Google doorway page penalties."
+}

@@ -1,0 +1,130 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-02-12",
+
+  "workflow": {
+    "citiesPerAgent": 7,
+    "maxCitiesLocal": 50,
+    "maxCitiesNational": 200,
+    "maxCitiesPerState": 25,
+    "parallelAgents": 4
+  },
+
+  "api": {
+    "jinaRateLimitMs": 1000,
+    "jinaTimeoutMs": 30000,
+    "maxRetries": 3,
+    "retryDelayMs": 2000
+  },
+
+  "validation": {
+    "minLandmarksPerCity": 3,
+    "minHighwaysPerCity": 2,
+    "minNeighborsPerCity": 3,
+    "maxNeuralMeshNeighbors": 4,
+    "minServiceCount": 3,
+    "maxServiceCount": 15
+  },
+
+  "seo": {
+    "titleMaxLength": 60,
+    "descriptionMaxLength": 160,
+    "minContentWordsPerPage": 1500,
+    "maxKeywordsPerPage": 10
+  },
+
+  "build": {
+    "revalidateSeconds": 86400,
+    "nodeMemoryMB": 4096,
+    "framework": "NextJS 15"
+  },
+
+  "ymylNiches": [
+    "title loans",
+    "payday loans",
+    "personal loans",
+    "installment loans",
+    "auto loans",
+    "medical services",
+    "legal services",
+    "insurance",
+    "financial services"
+  ],
+
+  "nonYmylNiches": [
+    "plumber",
+    "electrician",
+    "hvac",
+    "roofing",
+    "carpet cleaning",
+    "landscaping",
+    "auto repair",
+    "general contractor",
+    "cleaning services",
+    "pest control",
+    "locksmith",
+    "moving services"
+  ],
+
+  "schemas": {
+    "ymylDefault": "FinancialService",
+    "nonYmylDefault": "LocalBusiness",
+    "available": [
+      "LocalBusiness",
+      "FinancialService",
+      "MedicalBusiness",
+      "LegalService",
+      "HomeAndConstructionBusiness",
+      "AutomotiveBusiness"
+    ]
+  },
+
+  "legalTemplates": {
+    "required": [
+      "privacy-policy",
+      "terms-and-conditions"
+    ],
+    "ymylRequired": [
+      "e-consent",
+      "ccpa-privacy-rights",
+      "form-consent-language"
+    ]
+  },
+
+  "agents": {
+    "contentGeneration": {
+      "model": "opus",
+      "examples": ["city-page-generator", "location-generator", "business-researcher"]
+    },
+    "orchestration": {
+      "model": "sonnet",
+      "examples": ["design-generator", "nextjs-orchestrator"]
+    },
+    "validation": {
+      "model": "haiku",
+      "examples": ["validation-agent"]
+    },
+    "escalation": {
+      "model": "sonnet",
+      "examples": ["stuck"]
+    }
+  },
+
+  "phoneFormat": {
+    "us": "(XXX) XXX-XXXX",
+    "uk": "0XXX XXX XXXX",
+    "ie": "0XX XXX XXXX"
+  },
+
+  "defaults": {
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "10:00 AM - 4:00 PM",
+      "sunday": "Closed"
+    }
+  }
+}

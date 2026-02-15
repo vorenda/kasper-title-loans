@@ -1,0 +1,67 @@
+{
+  "stateCode": "FL",
+  "stateName": "Florida",
+  "serviceNiche": "Title Loans",
+  "lastUpdated": "2026-02-15",
+  "_fromCache": true,
+  "legalStatus": {
+    "isLegal": true,
+    "loanTypeAllowed": "Title Loans (Regulated under Ch. 537 and Ch. 516)",
+    "restrictions": "Must be licensed by Florida Office of Financial Regulation; Subject to strict interest rate caps and consumer protection requirements",
+    "notes": "Florida has two regulatory frameworks: Chapter 537 (Title Loan Act) provides stronger consumer protections. Chapter 516 (Consumer Finance) applies to larger loans."
+  },
+  "regulations": {
+    "maxAPR": "30% per annum on first $2,000; 24% per annum on $2,000-$3,000; 18% per annum over $3,000",
+    "maxLoanTerm": "30 days (extendable by mutual consent)",
+    "maxLoanAmount": "Up to $25,000 under Ch. 516",
+    "rolloverLimit": "No limit but interest cannot exceed original rate",
+    "allowsRollover": true,
+    "capitalizedInterest": false,
+    "interestCalculation": "Simple interest only"
+  },
+  "fees": {
+    "maxNSFFee": "Greater of $20 or actual charge",
+    "maxLatePaymentFee": "$15 monthly/$7.50 semimonthly after 10 days",
+    "maxOriginationFee": "$25 for credit investigation",
+    "maxPrepaymentPenalty": "None"
+  },
+  "licensing": {
+    "required": true,
+    "licenseType": "Title Loan Lender License (Ch. 537) or Consumer Finance License (Ch. 516)",
+    "contactPhone": "(850) 487-9687",
+    "regulatoryUrl": "https://www.flofr.gov",
+    "regulatoryBody": "Florida Office of Financial Regulation (OFR)"
+  },
+  "consumerProtections": {
+    "saleNotice": "10 days advance written notice",
+    "surplusReturn": "Within 30 days after sale",
+    "rightToReclaim": "Yes, before sale by paying balance plus costs",
+    "rightToRescind": {
+      "period": "N/A",
+      "available": false
+    },
+    "repossessionNotice": "Required under Ch. 537",
+    "personalPropertyReturn": "45 days storage required"
+  },
+  "cityPageContent": {
+    "headline": "Understanding Title Loan Laws in Florida",
+    "intro": "Residents of {{city}} are protected by Florida's comprehensive title loan regulations under the Florida Office of Financial Regulation.",
+    "keyPoints": [
+      "30% APR cap on first $2,000",
+      "Licensed by FL OFR",
+      "Written agreement required",
+      "Notice before repossession",
+      "10 days notice before sale",
+      "Surplus returned within 30 days",
+      "Right to prepay without penalty"
+    ],
+    "disclaimer": "For educational purposes only. Consult FL OFR at www.flofr.gov or (850) 487-9687"
+  },
+  "researchSources": [
+    "Florida Statutes Chapter 537 - Title Loan Act",
+    "Florida Statutes Chapter 516 - Consumer Finance",
+    "Florida Office of Financial Regulation",
+    "Florida Attorney General Consumer Protection",
+    "Consumer Federation of America"
+  ]
+}

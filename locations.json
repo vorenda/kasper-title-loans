@@ -1,0 +1,456 @@
+{
+  "mode": "state",
+  "serviceNiche": "Title Loans",
+  "serviceArea": {
+    "name": "Multi-State Service Area",
+    "type": "state",
+    "states": ["CA", "TX", "WA", "FL"]
+  },
+  "totalLocations": 8,
+  "citiesPerState": 2,
+  "generatedAt": "2026-02-15T12:00:00Z",
+  "cacheStats": {
+    "fromCache": 8,
+    "newlyResearched": 0,
+    "totalJinaCallsSaved": 32,
+    "cacheHitRate": "100%"
+  },
+  "stateBreakdown": {
+    "CA": {
+      "stateName": "California",
+      "cityCount": 2,
+      "cities": ["Los Angeles", "San Francisco"]
+    },
+    "TX": {
+      "stateName": "Texas",
+      "cityCount": 2,
+      "cities": ["Houston", "Dallas"]
+    },
+    "WA": {
+      "stateName": "Washington",
+      "cityCount": 2,
+      "cities": ["Seattle", "Spokane"]
+    },
+    "FL": {
+      "stateName": "Florida",
+      "cityCount": 2,
+      "cities": ["Miami", "Tampa"]
+    }
+  },
+  "locations": [
+    {
+      "id": "los-angeles-ca",
+      "name": "Los Angeles",
+      "slug": "los-angeles",
+      "stateCode": "CA",
+      "stateName": "California",
+      "countyName": "Los Angeles County",
+      "localAreaCode": "213",
+      "coordinates": {
+        "latitude": 34.1141,
+        "longitude": -118.4068
+      },
+      "population": 11885700,
+      "timezone": "America/Los_Angeles",
+      "zips": ["90291", "90293", "90292", "91316", "91311", "90035", "90034", "90037", "90031", "90039"],
+      "localFacts": {
+        "landmarks": [
+          "Griffith Observatory",
+          "Hollywood Sign",
+          "Santa Monica Pier",
+          "Getty Center",
+          "Crypto.com Arena",
+          "Los Angeles City Hall",
+          "Venice Beach",
+          "Olvera Street",
+          "Echo Park"
+        ],
+        "highways": [
+          "I-405 (San Diego Freeway)",
+          "I-10 (Santa Monica Freeway)",
+          "US-101 (Hollywood Freeway)",
+          "I-710 (Long Beach Freeway)",
+          "I-5 (Golden State Freeway)"
+        ],
+        "majorExits": [
+          "I-405 Exit 53 (Sunset Blvd - Hollywood)",
+          "I-10 Exit 8 (Downtown LA)",
+          "I-5 Exit 74 (Downtown LA)"
+        ],
+        "neighboringTowns": [
+          "Pasadena",
+          "Long Beach",
+          "Glendale",
+          "Burbank",
+          "Santa Monica",
+          "West Hollywood",
+          "Beverly Hills",
+          "Inglewood"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["San Francisco"],
+        "nearbyInState": ["San Francisco"]
+      }
+    },
+    {
+      "id": "san-francisco-ca",
+      "name": "San Francisco",
+      "slug": "san-francisco",
+      "stateCode": "CA",
+      "stateName": "California",
+      "countyName": "San Francisco County",
+      "localAreaCode": "415",
+      "coordinates": {
+        "latitude": 37.7558,
+        "longitude": -122.4449
+      },
+      "population": 3364860,
+      "timezone": "America/Los_Angeles",
+      "zips": ["94130", "94131", "94132", "94133", "94134", "94103", "94102", "94105", "94104", "94188"],
+      "localFacts": {
+        "landmarks": [
+          "Golden Gate Bridge",
+          "Cable Cars",
+          "Alcatraz Island",
+          "Painted Ladies (Victorian Houses)",
+          "Transamerica Pyramid"
+        ],
+        "highways": [
+          "US-101 (Bayshore Freeway)",
+          "I-80 (Eastshore Freeway)",
+          "CA-1 (Pacific Coast Highway)",
+          "CA-35 (Skyline Boulevard)",
+          "I-280 (Junipero Serra Freeway)"
+        ],
+        "majorExits": [
+          "US-101 Exit 428 (Golden Gate Bridge)",
+          "I-80 Exit 2 (Ferry Building)",
+          "US-101 Exit 433 (South Bay)"
+        ],
+        "neighboringTowns": [
+          "Oakland",
+          "Berkeley",
+          "Daly City",
+          "South San Francisco",
+          "San Mateo",
+          "Hayward",
+          "Vallejo",
+          "Marin County"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Los Angeles"],
+        "nearbyInState": ["Los Angeles"]
+      }
+    },
+    {
+      "id": "houston-tx",
+      "name": "Houston",
+      "slug": "houston",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "countyName": "Harris County",
+      "localAreaCode": "713",
+      "coordinates": {
+        "latitude": 29.786,
+        "longitude": -95.3885
+      },
+      "population": 6046390,
+      "timezone": "America/Chicago",
+      "zips": ["77069", "77068", "77061", "77060", "77063", "77062", "77065", "77064", "77067", "77066"],
+      "localFacts": {
+        "landmarks": [
+          "Space Center Houston",
+          "Houston Museum of Natural Science",
+          "Minute Maid Park",
+          "Hermann Park",
+          "The Galleria",
+          "Buffalo Bayou Park"
+        ],
+        "highways": [
+          "I-10",
+          "I-45",
+          "I-610",
+          "US-59",
+          "US-290"
+        ],
+        "majorExits": [
+          "I-10 Exit 767 (Downtown)",
+          "I-45 Exit 46 (Downtown)"
+        ],
+        "neighboringTowns": [
+          "Sugar Land",
+          "Pearland",
+          "Pasadena",
+          "The Woodlands",
+          "Katy",
+          "League City",
+          "Missouri City",
+          "Baytown"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Dallas"],
+        "nearbyInState": ["Dallas"]
+      }
+    },
+    {
+      "id": "dallas-tx",
+      "name": "Dallas",
+      "slug": "dallas",
+      "stateCode": "TX",
+      "stateName": "Texas",
+      "countyName": "Dallas County",
+      "localAreaCode": "214",
+      "coordinates": {
+        "latitude": 32.7935,
+        "longitude": -96.7667
+      },
+      "population": 5843630,
+      "timezone": "America/Chicago",
+      "zips": ["75098", "75287", "75230", "75231", "75236", "75237", "75235", "75254", "75251", "75252"],
+      "localFacts": {
+        "landmarks": [
+          "Reunion Tower",
+          "Sixth Floor Museum at Dealey Plaza",
+          "Dallas Arts District",
+          "AT&T Stadium",
+          "Fair Park",
+          "Dallas Zoo"
+        ],
+        "highways": [
+          "I-35E",
+          "I-30",
+          "I-45",
+          "I-635",
+          "US-75"
+        ],
+        "majorExits": [
+          "I-35E Exit 428 (Downtown)",
+          "I-30 Exit 44 (Downtown)"
+        ],
+        "neighboringTowns": [
+          "Plano",
+          "Irving",
+          "Arlington",
+          "Fort Worth",
+          "Garland",
+          "Richardson",
+          "Mesquite",
+          "Grand Prairie"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Houston"],
+        "nearbyInState": ["Houston"]
+      }
+    },
+    {
+      "id": "seattle-wa",
+      "name": "Seattle",
+      "slug": "seattle",
+      "stateCode": "WA",
+      "stateName": "Washington",
+      "countyName": "King County",
+      "localAreaCode": "206",
+      "coordinates": {
+        "latitude": 47.6211,
+        "longitude": -122.3244
+      },
+      "population": 3555250,
+      "timezone": "America/Los_Angeles",
+      "zips": ["98109", "98108", "98105", "98104", "98107", "98106", "98101", "98103", "98102", "98154"],
+      "localFacts": {
+        "landmarks": [
+          "Space Needle",
+          "Pike Place Market",
+          "Museum of Pop Culture",
+          "Seattle Great Wheel",
+          "Chihuly Garden and Glass",
+          "Seattle Waterfront"
+        ],
+        "highways": [
+          "I-5",
+          "I-90",
+          "I-405",
+          "SR-99",
+          "SR-520"
+        ],
+        "majorExits": [
+          "I-5 Exit 165 (Downtown)",
+          "I-90 Exit 2 (Downtown)"
+        ],
+        "neighboringTowns": [
+          "Bellevue",
+          "Tacoma",
+          "Redmond",
+          "Kirkland",
+          "Renton",
+          "Kent",
+          "Everett",
+          "Federal Way"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Spokane"],
+        "nearbyInState": ["Spokane"]
+      }
+    },
+    {
+      "id": "spokane-wa",
+      "name": "Spokane",
+      "slug": "spokane",
+      "stateCode": "WA",
+      "stateName": "Washington",
+      "countyName": "Spokane County",
+      "localAreaCode": "509",
+      "coordinates": {
+        "latitude": 47.6671,
+        "longitude": -117.433
+      },
+      "population": 458988,
+      "timezone": "America/Los_Angeles",
+      "zips": ["99201", "99203", "99202", "99205", "99204", "99207", "99208", "99258", "99224", "99223"],
+      "localFacts": {
+        "landmarks": [
+          "Riverfront Park",
+          "Spokane Falls",
+          "Manito Park",
+          "Expo '74 U.S. Pavilion",
+          "Northwest Museum of Arts and Culture",
+          "Clock Tower"
+        ],
+        "highways": [
+          "I-90",
+          "US-2",
+          "US-395",
+          "SR-27",
+          "SR-290"
+        ],
+        "majorExits": [
+          "I-90 Exit 280 (Downtown)",
+          "I-90 Exit 281 (Riverfront)"
+        ],
+        "neighboringTowns": [
+          "Spokane Valley",
+          "Liberty Lake",
+          "Cheney",
+          "Airway Heights",
+          "Medical Lake",
+          "Millwood",
+          "Post Falls",
+          "Coeur d'Alene"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Seattle"],
+        "nearbyInState": ["Seattle"]
+      }
+    },
+    {
+      "id": "miami-fl",
+      "name": "Miami",
+      "slug": "miami",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "countyName": "Miami-Dade County",
+      "localAreaCode": "305",
+      "coordinates": {
+        "latitude": 25.784,
+        "longitude": -80.2101
+      },
+      "population": 6113980,
+      "timezone": "America/New_York",
+      "zips": ["33128", "33129", "33125", "33126", "33127", "33149", "33144", "33145", "33142", "33139"],
+      "localFacts": {
+        "landmarks": [
+          "Art Deco Historic District",
+          "Wynwood Walls",
+          "Vizcaya Museum & Gardens",
+          "Perez Art Museum Miami",
+          "South Pointe Park",
+          "Bayside Marketplace"
+        ],
+        "highways": [
+          "I-95 (Atlantic Coast Freeway)",
+          "Florida Turnpike",
+          "US-1 (Biscayne Boulevard)",
+          "I-395 (Dolphin Expressway)",
+          "SR-836 (Dolphin Expressway)"
+        ],
+        "majorExits": [
+          "I-95 Exit 12 (Downtown Miami)",
+          "I-95 Exit 15 (Wynwood)",
+          "I-395 Exit 2A (Wynwood Walls)"
+        ],
+        "neighboringTowns": [
+          "Miami Beach",
+          "Coral Gables",
+          "Hialeah",
+          "Doral",
+          "Aventura",
+          "Homestead",
+          "Miami Springs",
+          "North Miami"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Tampa"],
+        "nearbyInState": ["Tampa"]
+      }
+    },
+    {
+      "id": "tampa-fl",
+      "name": "Tampa",
+      "slug": "tampa",
+      "stateCode": "FL",
+      "stateName": "Florida",
+      "countyName": "Hillsborough County",
+      "localAreaCode": "813",
+      "coordinates": {
+        "latitude": 27.9945,
+        "longitude": -82.4447
+      },
+      "population": 2906040,
+      "timezone": "America/New_York",
+      "zips": ["33629", "33621", "33620", "33619", "33616", "33613", "33617", "33614", "33610", "33611"],
+      "localFacts": {
+        "landmarks": [
+          "Busch Gardens Tampa Bay",
+          "Florida Aquarium",
+          "Ybor City Historic District",
+          "Hyde Park Village",
+          "Tampa Riverwalk",
+          "Raymond James Stadium"
+        ],
+        "highways": [
+          "I-275 (Lee Roy Selmon Expressway)",
+          "I-4 (Dwight D. Eisenhower Freeway)",
+          "I-75 (Sunshine State Freeway)",
+          "Florida Turnpike",
+          "US-41 (Tampa Bay Bypass)"
+        ],
+        "majorExits": [
+          "I-275 Exit 41 (Downtown Tampa)",
+          "I-75 Exit 254 (Busch Gardens)",
+          "I-4 Exit 2 (Westshore)"
+        ],
+        "neighboringTowns": [
+          "St. Petersburg",
+          "Clearwater",
+          "Brandon",
+          "Temple Terrace",
+          "Plant City",
+          "Lakeland",
+          "Pinellas Park",
+          "Largo"
+        ]
+      },
+      "neuralMesh": {
+        "stateRing": ["Miami"],
+        "nearbyInState": ["Miami"]
+      }
+    }
+  ]
+}

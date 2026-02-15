@@ -1,0 +1,45 @@
+{
+  "serviceNiche": "Title Loans",
+  "totalStates": 4,
+  "generatedAt": "2026-02-15T00:00:00Z",
+  "cacheStats": {
+    "fromCache": 4,
+    "newlyResearched": 0,
+    "jinaCallsSaved": 12
+  },
+  "states": {
+    "CA": {
+      "name": "California",
+      "isLegal": true,
+      "regulationLevel": "strict",
+      "maxAPR": "30%",
+      "fromCache": true
+    },
+    "TX": {
+      "name": "Texas",
+      "isLegal": true,
+      "regulationLevel": "permissive",
+      "maxAPR": "No cap (100-300%+ effective)",
+      "fromCache": true
+    },
+    "WA": {
+      "name": "Washington",
+      "isLegal": true,
+      "regulationLevel": "strict",
+      "maxAPR": "36%",
+      "fromCache": true
+    },
+    "FL": {
+      "name": "Florida",
+      "isLegal": true,
+      "regulationLevel": "moderate",
+      "maxAPR": "30% on first $2,000",
+      "fromCache": true
+    }
+  },
+  "regulationBreakdown": {
+    "permissive": ["TX"],
+    "moderate": ["FL"],
+    "strict": ["CA", "WA"]
+  }
+}
